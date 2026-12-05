@@ -13,7 +13,6 @@ export function ClinicTourSlider() {
   const go = (d: number) => setI((i + d + n) % n)
   useEffect(() => {
     if (paused) return
-    if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const t = setTimeout(() => setI((x) => (x + 1) % n), 5000)
     return () => clearTimeout(t)
   }, [i, paused, n])

@@ -8,6 +8,7 @@ import { PAGE_LABELS } from '@/lib/i18n/page-labels'
 import { useLanguage } from './language-context'
 import { HeartHandshake, Crown, Cpu, Infinity as InfinityIcon } from 'lucide-react'
 import { Ornament } from './ornament'
+import Image from 'next/image'
 
 const ICONS = [HeartHandshake, Crown, Cpu, InfinityIcon]
 
@@ -64,6 +65,7 @@ export function WhyUs({ standalone = false }: { standalone?: boolean }) {
               </article>
             )
           })}
+        </div>
         </div>
       </div>
     </section>

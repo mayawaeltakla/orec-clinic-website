@@ -73,8 +73,13 @@ export function Hero() {
   }, [prev])
 
   useEffect(() => {
+    const onVis = () => setPaused(document.hidden)
+    document.addEventListener('visibilitychange', onVis)
+    return () => document.removeEventListener('visibilitychange', onVis)
+  }, [])
+
+  useEffect(() => {
     if (paused || !ready) return
-    if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const t = setInterval(() => show((current.current + 1) % SLIDES.length), 5000)
     return () => clearInterval(t)
   }, [paused, slide, ready])
@@ -87,10 +92,6 @@ export function Hero() {
     <section id="top" className="relative overflow-hidden pt-16 lg:pt-20">
       <div
         className="relative min-h-[620px] lg:min-h-[720px] 2xl:min-h-[800px]"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
-        onFocus={() => setPaused(true)}
-        onBlur={() => setPaused(false)}
         role="group"
         aria-roledescription="carousel"
       >

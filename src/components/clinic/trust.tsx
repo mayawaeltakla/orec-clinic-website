@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { ShieldCheck, Stethoscope, MessageSquareQuote, CalendarDays, Globe, HeartHandshake } from 'lucide-react'
 import { useLanguage } from './language-context'
 import { Ornament } from './ornament'
+import Image from 'next/image'
 import { TRUST_LABELS } from '@/lib/i18n/trust-labels'
 import { SECTION_LABELS } from '@/lib/i18n/section-labels'
 import { clientHome } from '@/lib/i18n/client-home'
@@ -66,7 +67,11 @@ export function Trust() {
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="mt-8 grid items-center gap-8 lg:grid-cols-2">
+        <figure className="mx-auto w-full max-w-md overflow-hidden rounded-3xl border border-border shadow-[0_24px_60px_-34px_rgba(10,46,77,0.5)]">
+          <Image src="/promo/trust-safety.jpg" alt="Trust and safety with Orec Clinic" width={1254} height={1254} sizes="(min-width:1024px) 40vw, 90vw" className="h-auto w-full" />
+        </figure>
+        <div className="grid grid-cols-1 gap-5">
           {cards.map(({ icon: Icon, title, text, soon, href, cta, license: isLicense }) => (
             <article key={title} className="lift relative flex flex-col rounded-2xl border border-border bg-card p-6 sm:p-7">
               {soon && (
@@ -91,6 +96,7 @@ export function Trust() {
               )}
             </article>
           ))}
+        </div>
         </div>
 
         {logos.length > 0 && (

@@ -48,10 +48,10 @@ export const RESULTS: ResultItem[] = [
  * `where`: 'home' = trust strip + footer, 'license' = inside the licences dialog.
  */
 export const PARTNER_LOGOS: { name: string; src: string; where: ('home' | 'license')[] }[] = [
-  { name: 'Health Türkiye', src: '/logos/health-turkiye.png', where: ['home', 'license'] },
-  { name: 'Orec Clinic — Sağlık Hizmetleri', src: '/logos/plaque.png', where: ['home'] },
-  { name: 'T.C. Sağlık Bakanlığı', src: '/logos/saglik-bakanligi.png', where: ['license'] },
-  { name: 'T.C. Ticaret Bakanlığı', src: '/logos/ticaret-bakanligi.png', where: ['license'] },
+  { name: 'Health Türkiye', src: '/logos/health-turkiye.png', where: ['license'] },
+  { name: 'Orec Clinic — Sağlık Hizmetleri', src: '/logos/plaque.png', where: [] },
+  { name: 'T.C. Sağlık Bakanlığı', src: '/logos/saglik-bakanligi.png', where: ['home', 'license'] },
+  { name: 'T.C. Ticaret Bakanlığı', src: '/logos/ticaret-bakanligi.png', where: ['home', 'license'] },
   { name: 'TÜRSAB', src: '/logos/tursab.png', where: ['license'] },
   { name: 'Türk Patent ve Marka Kurumu', src: '/logos/turk-patent.png', where: ['license'] },
 ]

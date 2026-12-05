@@ -9,7 +9,6 @@ import { DEPT_SLUG_BY_ID } from '@/lib/services-content/config'
 import { Mail, Phone, MapPin, Clock, Star } from 'lucide-react'
 import { AVAILABLE_247, RATE_US } from '@/lib/i18n/availability'
 import { SOCIALS } from './social-icons'
-import { PARTNER_LOGOS } from '@/lib/results'
 
 export function Footer() {
   const { dict, lp, lang } = useLanguage()
@@ -67,6 +66,16 @@ export function Footer() {
                   </a>
                 ))}
               </div>
+              <a
+                href={`https://wa.me/${CLINIC.whatsappNumber}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp — Orec Clinic"
+                className="mt-5 inline-block transition hover:scale-[1.03]"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/logos/footer/plaque.png" alt="Orec Clinic — Sağlık Hizmetleri, Ağız ve Diş Sağlığı Polikliniği" width={900} height={300} className="h-auto w-56 max-w-full" loading="lazy" />
+              </a>
             </div>
           </div>
 
@@ -104,6 +113,12 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+            <div className="mt-6 flex flex-col items-start gap-4">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logos/footer/health-turkiye.png" alt="Health Türkiye" width={500} height={319} className="h-auto w-32" loading="lazy" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logos/footer/tursab.png" alt="TÜRSAB" width={500} height={204} className="h-auto w-32" loading="lazy" />
+            </div>
           </div>
 
           {/* Contact */}
@@ -155,28 +170,26 @@ export function Footer() {
               </li>
               {CLINIC.reviewUrl && (
                 <li>
-                  <a href={CLINIC.reviewUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-gold/50 px-4 py-1.5 text-xs font-bold text-gold-2 transition-colors hover:border-gold">
-                    <Star className="h-3.5 w-3.5" aria-hidden />
+                  <a href={CLINIC.reviewUrl} target="_blank" rel="noopener noreferrer" className="btn-gold btn-shine inline-flex min-h-12 items-center gap-2 rounded-full px-6 text-base font-extrabold">
+                    <Star className="h-5 w-5 fill-current" aria-hidden />
                     {RATE_US[lang.code]}
                   </a>
                 </li>
               )}
+              <li>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/logos/payment-methods.png" alt="Visa, Mastercard, American Express, Discover, UnionPay, PayPal, Apple Pay, Google Pay, Diners Club" width={640} height={187} className="h-auto w-64 max-w-full" loading="lazy" />
+              </li>
             </ul>
           </div>
         </div>
 
-        <ul className="mt-12 flex flex-wrap items-center justify-center gap-4 border-t border-white/15 pt-8" aria-label="Health Türkiye">
-          {PARTNER_LOGOS.map((l) => (
-            <li key={l.name} className="flex h-20 items-center rounded-xl bg-white px-5">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={l.src} alt={l.name} className="max-h-14 w-auto object-contain" loading="lazy" />
-            </li>
-          ))}
-          <li className="flex h-20 items-center rounded-xl bg-white px-3">
+        <div className="mt-12 flex justify-center border-t border-white/15 pt-8">
+          <a href={lp('/')} aria-label="Orec Clinic — Home" className="inline-flex transition hover:scale-105">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logos/payment-methods.png" alt="Visa, Mastercard, American Express, Discover, UnionPay, PayPal, Apple Pay, Google Pay, Diners Club" width={640} height={187} className="max-h-14 w-auto object-contain" loading="lazy" />
-          </li>
-        </ul>
+            <img src="/orec-logo.png" alt="Orec Clinic — عيادة أوريك" width={126} height={64} className="h-20 w-auto" loading="lazy" />
+          </a>
+        </div>
 
         <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-white/15 pt-6 text-center sm:flex-row sm:text-start">
           <p className="text-xs text-muted-foreground">
