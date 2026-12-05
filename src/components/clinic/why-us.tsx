@@ -37,7 +37,11 @@ export function WhyUs({ standalone = false }: { standalone?: boolean }) {
 
         )}
 
-        <div className={`${standalone ? '' : 'mt-14'} grid gap-6 rounded-3xl bg-accent/60 p-6 sm:grid-cols-2 sm:p-8 lg:grid-cols-4 lg:gap-8 lg:p-10`}>
+        <div className={`${standalone ? '' : 'mt-14'} grid items-center gap-8 lg:grid-cols-5 lg:gap-10`}>
+          <figure className="mx-auto w-full max-w-sm overflow-hidden rounded-3xl border border-border shadow-[0_24px_60px_-34px_rgba(10,46,77,0.5)] lg:col-span-2 lg:max-w-none">
+            <Image src="/promo/why-family.jpg" alt="Why do patients choose Orec Clinic as their family?" width={1086} height={1448} sizes="(min-width:1024px) 40vw, 90vw" className="h-auto w-full" />
+          </figure>
+        <div className="grid gap-4 rounded-3xl bg-accent/60 p-4 sm:grid-cols-2 sm:p-6 lg:col-span-3">
           {dict.why.items.map((item, i) => {
             const Icon = ICONS[i % ICONS.length]
             return (
