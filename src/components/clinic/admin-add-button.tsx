@@ -1,12 +1,23 @@
 'use client'
 
+import { useEffect, useState } from 'react'
 import { Plus } from 'lucide-react'
 import { useLanguage } from './language-context'
 import { SECTION_LABELS } from '@/lib/i18n/section-labels'
 
-/** Visible to everyone; the editor behind it is protected by the admin password. */
+/** Shown only to a signed-in admin (the public never sees it). */
 export function AdminAddButton() {
   const { lp, lang } = useLanguage()
+  const [admin, setAdmin] = useState(false)
+  useEffect(() => {
+    let off = false
+    fetch('/api/admin/me', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((j) => { if (!off && j?.ok) setAdmin(true) })
+      .catch(() => {})
+    return () => { off = true }
+  }, [])
+  if (!admin) return null
   return (
     <a
       href={lp('/admin?new=1')}

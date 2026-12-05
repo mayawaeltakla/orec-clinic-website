@@ -1,7 +1,8 @@
 'use client'
 
 import { useLanguage } from './language-context'
-import { PageBanner } from './page-banner'
+import { ImageBanner } from './page-banner'
+import { BANNERS } from '@/lib/banners'
 import { PAGE_LABELS } from '@/lib/i18n/page-labels'
 import { getLegalDoc, LEGAL_UPDATED } from '@/lib/legal-content'
 
@@ -12,7 +13,7 @@ export function LegalPage({ kind }: { kind: 'privacy' | 'terms' }) {
   const title = kind === 'privacy' ? L.privacy : L.terms
   return (
     <>
-      <PageBanner image="/orec-reception.jpg" title={title} crumbs={[{ label: title }]} />
+      <ImageBanner art={kind === 'privacy' ? BANNERS.privacy : BANNERS.terms} title={title} crumbs={[{ label: title }]} />
     <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-16">
       <p className="text-xs text-muted-foreground">
         {L.updated}: <time dateTime={LEGAL_UPDATED}>{LEGAL_UPDATED}</time>

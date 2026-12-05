@@ -75,13 +75,18 @@ export function Contact({ standalone = false, formOnly = false, defaultService }
     setConsentErr(false)
     setWaSnapshot(waText)
     setStatus('sending')
+    // The request goes to the clinic's WhatsApp: open the chat with the form data pre-filled.
+    const waUrl = whatsappLink(waText)
+    const w = window.open(waUrl, '_blank', 'noopener')
+    if (!w) window.location.href = waUrl
     try {
-      const res = await fetch('/api/contact', {
+      // Best-effort copy by email (ignored if mail is not configured)
+      fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name, phone, service, message, lang: lang.code, consent: true, website }),
-      })
-      if (!res.ok) throw new Error('failed')
+        keepalive: true,
+      }).catch(() => {})
       setStatus('success')
       setName('')
       setPhone('')

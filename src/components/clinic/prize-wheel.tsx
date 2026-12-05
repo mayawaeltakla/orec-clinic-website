@@ -64,10 +64,10 @@ export function PrizeWheel() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="btn-gold fixed bottom-4 z-50 flex min-h-12 items-center gap-2 rounded-full px-4 text-sm font-extrabold shadow-xl ltr:left-4 rtl:right-4 sm:bottom-5"
+        className="btn-gold btn-shine fixed bottom-4 z-50 flex min-h-14 items-center gap-2.5 rounded-full px-6 text-base font-extrabold ltr:left-4 rtl:right-4 sm:bottom-5"
         style={{ bottom: 'max(1rem, env(safe-area-inset-bottom))' }}
       >
-        <Gift className="h-5 w-5 animate-pulse" aria-hidden />
+        <Gift className="h-6 w-6" aria-hidden />
         {T.wheelButton}
       </button>
 

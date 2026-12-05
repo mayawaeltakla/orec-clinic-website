@@ -9,4 +9,6 @@ export const BANNERS = {
   contact: { src: '/banners/contact.jpg', width: 2172, height: 724 },
   why: { src: '/banners/why.jpg', width: 2172, height: 724 },
   about: { src: '/banners/about.jpg', width: 2172, height: 724 },
+  terms: { src: '/banners/terms.jpg', width: 1672, height: 941 },
+  privacy: { src: '/banners/privacy.jpg', width: 1672, height: 941 },
 } satisfies Record<string, BannerArt>

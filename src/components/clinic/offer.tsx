@@ -3,6 +3,7 @@
 import { Plane, Car, Languages, FileText, Pill, Landmark, BadgeCheck, CreditCard } from 'lucide-react'
 import { useLanguage } from './language-context'
 import { Ornament } from './ornament'
+import Image from 'next/image'
 import { clientHome } from '@/lib/i18n/client-home'
 
 const ICONS = [Plane, Car, Languages, FileText, Pill, Landmark, BadgeCheck]
@@ -22,7 +23,11 @@ export function Offer() {
           </h2>
           <Ornament />
         </div>
-        <ul className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid items-start gap-8 lg:grid-cols-5">
+        <figure className="overflow-hidden rounded-3xl border border-border shadow-[0_24px_60px_-34px_rgba(10,46,77,0.5)] lg:sticky lg:top-24 lg:col-span-2">
+          <Image src="/hero/vip-car.jpg" alt="Orec Clinic VIP Vito transfer — استقبال من المطار بسيارات VIP" width={1672} height={941} sizes="(min-width:1024px) 40vw, 92vw" className="h-auto w-full" />
+        </figure>
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-3">
           {T.offerItems.map((it, i) => {
             const Icon = ICONS[i % ICONS.length]
             return (
@@ -37,7 +42,7 @@ export function Offer() {
               </li>
             )
           })}
-          <li className="flex items-center gap-4 rounded-2xl border border-gold/40 bg-gold/10 p-5 sm:col-span-2 lg:col-span-1">
+          <li className="flex items-center gap-4 rounded-2xl border border-gold/40 bg-gold/10 p-5 sm:col-span-2">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold/50 text-gold" aria-hidden>
               <CreditCard className="h-6 w-6" />
             </span>
@@ -48,6 +53,7 @@ export function Offer() {
             </div>
           </li>
         </ul>
+        </div>
       </div>
     </section>
   )
