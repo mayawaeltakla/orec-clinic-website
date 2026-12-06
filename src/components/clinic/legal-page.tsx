@@ -4,7 +4,7 @@ import { useLanguage } from './language-context'
 import { ImageBanner } from './page-banner'
 import { BANNERS } from '@/lib/banners'
 import { PAGE_LABELS } from '@/lib/i18n/page-labels'
-import { getLegalDoc, LEGAL_UPDATED } from '@/lib/legal-content'
+import { LEGAL_UPDATED, type LegalDoc } from '@/lib/legal-content'
 
 /** Block syntax inside a section's `p` (see lib/legal-ar.ts): "#:" sub-heading, "-:" bullet, "N:" numbered, "T:" table JSON, else paragraph. */
 function Blocks({ items }: { items: string[] }) {
@@ -65,10 +65,9 @@ function Blocks({ items }: { items: string[] }) {
   return <>{out}</>
 }
 
-export function LegalPage({ kind }: { kind: 'privacy' | 'terms' }) {
+export function LegalPage({ kind, doc, fallback }: { kind: 'privacy' | 'terms'; doc: LegalDoc; fallback: boolean }) {
   const { lang } = useLanguage()
   const L = PAGE_LABELS[lang.code]
-  const { doc, fallback } = getLegalDoc(kind, lang.code)
   const title = kind === 'privacy' ? L.privacy : L.terms
   const long = doc.sections.length > 12
   return (
