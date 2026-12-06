@@ -3,7 +3,7 @@ import { SiteShell } from '@/components/clinic/site-shell'
 import { LegalPage } from '@/components/clinic/legal-page'
 import { getLanguageBySlug } from '@/lib/i18n'
 import { PAGE_LABELS } from '@/lib/i18n/page-labels'
-import { getLegalDoc } from '@/lib/legal-content'
+import { loadLegalDoc } from '@/lib/legal-load'
 import { buildMetadata } from '@/lib/seo'
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   if (!meta) return {}
   const L = PAGE_LABELS[meta.code]
   const title = L.terms
-  const { doc } = getLegalDoc('terms', meta.code)
+  const { doc } = await loadLegalDoc('terms', meta.code)
   return {
     ...buildMetadata({ lang: meta.code, path: '/terms', title: `${title} | Orec Clinic`, description: doc.sections[0].p[0] }),
   }
@@ -24,7 +24,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   if (!meta) notFound()
   return (
     <SiteShell lang={meta.code}>
-      <LegalPage kind="terms" />
+      <LegalPage kind="terms" {...(await loadLegalDoc('terms', meta.code))} />
     </SiteShell>
   )
 }
