@@ -10,6 +10,8 @@ export interface SubServiceDef {
   en: string
   icon: string
   image?: string
+  /** Two images shown side by side under the hero (first at the start side: right in RTL) */
+  gallery?: [string, string]
   /** Cosmetic surgery only — group slug this service belongs to */
   group?: 'face' | 'body' | 'intimate'
 }
@@ -49,7 +51,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'dental-implants', image: '/services/dental/dental-implants.jpg', en: 'Dental Implants', icon: '🦷' },
       { slug: 'hollywood-smile', image: '/services/dental/hollywood-smile.jpg', en: 'Hollywood Smile', icon: '✨' },
       { slug: 'restorative-dentistry', image: '/services/dental/restorative-dentistry.jpg', en: 'Restorative Dentistry', icon: '🛠️' },
-      { slug: 'teeth-whitening', image: '/services/dental/teeth-whitening.jpg', en: 'Teeth Whitening', icon: '⚡' },
+      { slug: 'teeth-whitening', image: '/services/dental/teeth-whitening.jpg', gallery: ['/services/dental/teeth-whitening-1.jpg', '/services/dental/teeth-whitening-2.jpg'], en: 'Teeth Whitening', icon: '⚡' },
     ],
   },
   {
