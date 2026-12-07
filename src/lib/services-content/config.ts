@@ -80,7 +80,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'cheek-enhancement', en: 'Cheek Enhancement / Dimples', icon: '😊', group: 'face', image: '/services/cosmetic/cheek-enhancement.jpg' },
       { slug: 'body-contouring', en: 'Body Contouring / Liposuction', icon: '🧬', group: 'body', image: '/services/cosmetic/body-contouring.jpg' },
       { slug: 'breast-surgery', en: 'Breast Surgery / Mammoplasty', icon: '🎗️', group: 'body', image: '/services/cosmetic/breast-surgery.jpg' },
-      { slug: 'gynecomastia', en: 'Gynecomastia Treatment', icon: '🧑‍⚕️', group: 'body', image: '/services/cosmetic/gynecomastia.jpg' },
+      { slug: 'gynecomastia', en: 'Gynecomastia Treatment', icon: '🧑‍⚕️', group: 'body', image: '/services/cosmetic/gynecomastia.jpg', gallery: ['/services/cosmetic/gynecomastia-1.jpg', '/services/cosmetic/gynecomastia-2.jpg'] },
       { slug: 'tummy-tuck', en: 'Abdominoplasty / Tummy Tuck', icon: '🌀', group: 'body', image: '/services/cosmetic/tummy-tuck.jpg' },
       { slug: 'arm-lift', en: 'Brachioplasty / Arm Lift', icon: '💪', group: 'body', image: '/services/cosmetic/arm-lift.jpg' },
       { slug: 'thigh-lift', en: 'Thighplasty / Thigh Lift', icon: '🦵', group: 'body', image: '/services/cosmetic/thigh-lift.jpg' },
