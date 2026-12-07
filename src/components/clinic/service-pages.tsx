@@ -12,7 +12,7 @@ import type { LanguageCode } from '@/lib/i18n'
 import { CONTACT_EXTRAS } from '@/lib/i18n/contact-extras'
 import { whatsappLink } from '@/lib/i18n'
 import { Contact } from './contact'
-import { DepartmentExtrasView, FaqList } from './dept-extras'
+import { DepartmentExtrasView, CommonExtrasView, FaqList } from './dept-extras'
 import { FREE_CONSULT } from '@/lib/i18n/availability'
 import {
   ChevronLeft,
@@ -391,7 +391,10 @@ export function DepartmentPage({ deptSlug }: { deptSlug: string }) {
           {content.extras ? (
             <DepartmentExtrasView extras={content.extras} deptSlug={dept.slug} title={content.title} />
           ) : (
-            <CtaBand ui={ui} service={content.title} />
+            <>
+              {content.common && <CommonExtrasView common={content.common} />}
+              <CtaBand ui={ui} service={content.title} />
+            </>
           )}
         </div>
       </section>

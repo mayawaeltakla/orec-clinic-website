@@ -83,6 +83,8 @@ export interface DepartmentContent {
   /** Keyed by sub-service slug — must cover every slug in config.ts */
   services: Record<string, SubServiceContent>
   extras?: DepartmentExtras
+  /** Packages / journey / why-us reused from the dental template (set by the loader) */
+  common?: Pick<DepartmentExtras, 'packages' | 'journey' | 'why'>
 }
 
 /** Shared UI labels for the new pages */
