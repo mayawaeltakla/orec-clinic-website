@@ -84,7 +84,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'tummy-tuck', en: 'Abdominoplasty / Tummy Tuck', icon: '🌀', group: 'body', image: '/services/cosmetic/tummy-tuck.jpg', gallery: ['/services/cosmetic/tummy-tuck-1.jpg', '/services/cosmetic/tummy-tuck-2.jpg'] },
       { slug: 'arm-lift', en: 'Brachioplasty / Arm Lift', icon: '💪', group: 'body', image: '/services/cosmetic/arm-lift.jpg', gallery: ['/services/cosmetic/arm-lift-1.jpg', '/services/cosmetic/arm-lift-2.jpg'] },
       { slug: 'thigh-lift', en: 'Thighplasty / Thigh Lift', icon: '🦵', group: 'body', image: '/services/cosmetic/thigh-lift.jpg', gallery: ['/services/cosmetic/thigh-lift-1.jpg', '/services/cosmetic/thigh-lift-2.jpg'] },
-      { slug: 'bbl', en: 'Buttock Aesthetics / BBL', icon: '🍑', group: 'intimate', image: '/services/cosmetic/bbl.jpg' },
+      { slug: 'bbl', en: 'Buttock Aesthetics / BBL', icon: '🍑', group: 'intimate', image: '/services/cosmetic/bbl.jpg', gallery: ['/services/cosmetic/bbl-1.jpg', '/services/cosmetic/bbl-2.jpg'] },
       { slug: 'vaginal-rejuvenation', en: 'Vaginal Rejuvenation / Labiaplasty', icon: '🌸', group: 'intimate', image: '/services/cosmetic/vaginal-rejuvenation.jpg' },
       { slug: 'vaginal-fat-filler', en: 'Vaginal Fat & Filler Injection', icon: '💉', group: 'intimate', image: '/services/cosmetic/vaginal-fat-filler.jpg' },
       { slug: 'vaginoplasty', en: 'Vaginoplasty', icon: '🩺', group: 'intimate', image: '/services/cosmetic/vaginoplasty.jpg' },
