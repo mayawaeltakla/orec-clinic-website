@@ -68,7 +68,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'intimate', en: 'Intimate Area Aesthetics', icon: '🌸', image: '/services/cosmetic/intimate-aesthetics.jpg' },
     ],
     services: [
-      { slug: 'facelift', en: 'Facelift / Facial Aesthetics', icon: '⏳', group: 'face', image: '/services/cosmetic/facial-aesthetics.jpg' },
+      { slug: 'facelift', en: 'Facelift / Facial Aesthetics', icon: '⏳', group: 'face', image: '/services/cosmetic/facial-aesthetics.jpg', gallery: ['/services/cosmetic/facelift-1.jpg', '/services/cosmetic/facelift-2.jpg'] },
       { slug: 'brow-lift', en: 'Brow Lift', icon: '👁️', group: 'face', image: '/services/cosmetic/brow-lift.jpg', gallery: ['/services/cosmetic/brow-lift-1.jpg', '/services/cosmetic/brow-lift-2.jpg'] },
       { slug: 'rhinoplasty', en: 'Rhinoplasty', icon: '👃', group: 'face', image: '/services/cosmetic/rhinoplasty.jpg', gallery: ['/services/cosmetic/rhinoplasty-1.jpg', '/services/cosmetic/rhinoplasty-2.jpg'] },
       { slug: 'otoplasty', en: 'Otoplasty', icon: '👂', group: 'face', image: '/services/cosmetic/otoplasty.jpg', gallery: ['/services/cosmetic/otoplasty-1.jpg', '/services/cosmetic/otoplasty-2.jpg'] },
