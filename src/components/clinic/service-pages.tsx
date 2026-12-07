@@ -473,6 +473,15 @@ export function SubServicePage({ deptSlug, serviceSlug }: { deptSlug: string; se
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="gold-line mb-10" aria-hidden />
 
+          {def.gallery && (
+            <div className="mb-10 grid gap-4 sm:grid-cols-2">
+              {def.gallery.map((src) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img key={src} src={src} alt={content.title} loading="lazy" className="h-auto w-full rounded-2xl border border-border" />
+              ))}
+            </div>
+          )}
+
           <div className="space-y-8">
             {content.sections.filter((x) => x.lead).map((section, si) => (
               <SectionBlock key={`l${si}`} section={section} />
