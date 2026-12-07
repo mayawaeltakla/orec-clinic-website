@@ -103,7 +103,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
     services: [
       { slug: 'scalp-hair-transplant', en: 'Scalp Hair Transplantation', icon: '🌱', image: '/services/hair/scalp-hair-transplant.jpg' },
       { slug: 'beard-transplant', en: 'Beard & Mustache Transplantation', icon: '🧔', image: '/services/hair/beard-transplant.jpg' },
-      { slug: 'eyebrow-transplant', en: 'Eyebrow Transplantation', icon: '🪶', image: '/services/hair/eyebrow-transplant.jpg' },
+      { slug: 'eyebrow-transplant', en: 'Eyebrow Transplantation', icon: '🪶', image: '/services/hair/eyebrow-transplant.jpg', gallery: ['/services/hair/eyebrow-transplant-1.jpg', '/services/hair/eyebrow-transplant-2.jpg'] },
     ],
   },
   {
