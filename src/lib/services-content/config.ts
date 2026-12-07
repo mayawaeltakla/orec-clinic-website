@@ -50,7 +50,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
     services: [
       { slug: 'dental-implants', image: '/services/dental/dental-implants.jpg', gallery: ['/services/dental/dental-implants-1.jpg', '/services/dental/dental-implants-2.jpg'], en: 'Dental Implants', icon: '🦷' },
       { slug: 'hollywood-smile', image: '/services/dental/hollywood-smile.jpg', en: 'Hollywood Smile', icon: '✨' },
-      { slug: 'restorative-dentistry', image: '/services/dental/restorative-dentistry.jpg', en: 'Restorative Dentistry', icon: '🛠️' },
+      { slug: 'restorative-dentistry', image: '/services/dental/restorative-dentistry.jpg', gallery: ['/services/dental/restorative-dentistry-1.jpg', '/services/dental/restorative-dentistry-2.jpg'], en: 'Restorative Dentistry', icon: '🛠️' },
       { slug: 'teeth-whitening', image: '/services/dental/teeth-whitening.jpg', gallery: ['/services/dental/teeth-whitening-1.jpg', '/services/dental/teeth-whitening-2.jpg'], en: 'Teeth Whitening', icon: '⚡' },
     ],
   },
