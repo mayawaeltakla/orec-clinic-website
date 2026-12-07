@@ -72,7 +72,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'brow-lift', en: 'Brow Lift', icon: '👁️', group: 'face', image: '/services/cosmetic/brow-lift.jpg' },
       { slug: 'rhinoplasty', en: 'Rhinoplasty', icon: '👃', group: 'face', image: '/services/cosmetic/rhinoplasty.jpg' },
       { slug: 'otoplasty', en: 'Otoplasty', icon: '👂', group: 'face', image: '/services/cosmetic/otoplasty.jpg' },
-      { slug: 'lip-aesthetics', en: 'Lip Aesthetics / Cheiloplasty', icon: '💋', group: 'face', image: '/services/cosmetic/lip-aesthetics.jpg' },
+      { slug: 'lip-aesthetics', en: 'Lip Aesthetics / Cheiloplasty', icon: '💋', group: 'face', image: '/services/cosmetic/lip-aesthetics.jpg', gallery: ['/services/cosmetic/lip-aesthetics-1.jpg', '/services/cosmetic/lip-aesthetics-2.jpg'] },
       { slug: 'neck-lift', en: 'Neck Lift / Platysmaplasty', icon: '🦢', group: 'face', image: '/services/cosmetic/neck-lift.jpg' },
       { slug: 'blepharoplasty', en: 'Blepharoplasty / Eyelid Surgery', icon: '👀', group: 'face', image: '/services/cosmetic/blepharoplasty.jpg' },
       { slug: 'forehead-contouring', en: 'Forehead Reduction / Contouring', icon: '🪞', group: 'face', image: '/services/cosmetic/forehead-contouring.jpg' },
