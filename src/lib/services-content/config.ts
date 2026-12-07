@@ -82,7 +82,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'breast-surgery', en: 'Breast Surgery / Mammoplasty', icon: '🎗️', group: 'body', image: '/services/cosmetic/breast-surgery.jpg' },
       { slug: 'gynecomastia', en: 'Gynecomastia Treatment', icon: '🧑‍⚕️', group: 'body', image: '/services/cosmetic/gynecomastia.jpg', gallery: ['/services/cosmetic/gynecomastia-1.jpg', '/services/cosmetic/gynecomastia-2.jpg'] },
       { slug: 'tummy-tuck', en: 'Abdominoplasty / Tummy Tuck', icon: '🌀', group: 'body', image: '/services/cosmetic/tummy-tuck.jpg' },
-      { slug: 'arm-lift', en: 'Brachioplasty / Arm Lift', icon: '💪', group: 'body', image: '/services/cosmetic/arm-lift.jpg' },
+      { slug: 'arm-lift', en: 'Brachioplasty / Arm Lift', icon: '💪', group: 'body', image: '/services/cosmetic/arm-lift.jpg', gallery: ['/services/cosmetic/arm-lift-1.jpg', '/services/cosmetic/arm-lift-2.jpg'] },
       { slug: 'thigh-lift', en: 'Thighplasty / Thigh Lift', icon: '🦵', group: 'body', image: '/services/cosmetic/thigh-lift.jpg' },
       { slug: 'bbl', en: 'Buttock Aesthetics / BBL', icon: '🍑', group: 'intimate', image: '/services/cosmetic/bbl.jpg' },
       { slug: 'vaginal-rejuvenation', en: 'Vaginal Rejuvenation / Labiaplasty', icon: '🌸', group: 'intimate', image: '/services/cosmetic/vaginal-rejuvenation.jpg' },
