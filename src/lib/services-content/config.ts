@@ -76,7 +76,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'neck-lift', en: 'Neck Lift / Platysmaplasty', icon: '🦢', group: 'face', image: '/services/cosmetic/neck-lift.jpg' },
       { slug: 'blepharoplasty', en: 'Blepharoplasty / Eyelid Surgery', icon: '👀', group: 'face', image: '/services/cosmetic/blepharoplasty.jpg' },
       { slug: 'forehead-contouring', en: 'Forehead Reduction / Contouring', icon: '🪞', group: 'face', image: '/services/cosmetic/forehead-contouring.jpg' },
-      { slug: 'genioplasty', en: 'Genioplasty / Chin Augmentation', icon: '🪨', group: 'face', image: '/services/cosmetic/genioplasty.jpg' },
+      { slug: 'genioplasty', en: 'Genioplasty / Chin Augmentation', icon: '🪨', group: 'face', image: '/services/cosmetic/genioplasty.jpg', gallery: ['/services/cosmetic/genioplasty-1.jpg', '/services/cosmetic/genioplasty-2.jpg'] },
       { slug: 'cheek-enhancement', en: 'Cheek Enhancement / Dimples', icon: '😊', group: 'face', image: '/services/cosmetic/cheek-enhancement.jpg' },
       { slug: 'body-contouring', en: 'Body Contouring / Liposuction', icon: '🧬', group: 'body', image: '/services/cosmetic/body-contouring.jpg', gallery: ['/services/cosmetic/body-contouring-1.jpg', '/services/cosmetic/body-contouring-2.jpg'] },
       { slug: 'breast-surgery', en: 'Breast Surgery / Mammoplasty', icon: '🎗️', group: 'body', image: '/services/cosmetic/breast-surgery.jpg', gallery: ['/services/cosmetic/breast-surgery-1.jpg', '/services/cosmetic/breast-surgery-2.jpg'] },
