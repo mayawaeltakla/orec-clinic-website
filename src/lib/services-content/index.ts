@@ -10,6 +10,7 @@
 
 import type { LanguageCode } from '@/lib/i18n/types'
 import type { ServicesContent } from './types'
+import { applyCommonExtras } from './common-extras'
 
 const swissify = (s: string) => s.replace(/ß/g, 'ss')
 
@@ -37,7 +38,11 @@ const cache = new Map<LanguageCode, Promise<ServicesContent>>()
 export function loadServicesContent(code: LanguageCode): Promise<ServicesContent> {
   let entry = cache.get(code)
   if (!entry) {
-    entry = LOADERS[code]()
+    entry = LOADERS[code]().then((c) => {
+      const copy = structuredClone(c)
+      applyCommonExtras(code, copy.departments)
+      return copy
+    })
     cache.set(code, entry)
   }
   return entry

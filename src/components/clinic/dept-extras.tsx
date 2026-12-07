@@ -27,33 +27,11 @@ export function FaqList({ heading, items }: { heading: string; items: FaqItem[] 
   )
 }
 
-/** Client's department template: which service suits me → packages → journey → why us → results → FAQ → final CTA */
-export function DepartmentExtrasView({ extras, deptSlug, title }: { extras: DepartmentExtras; deptSlug: string; title: string }) {
-  const { lp, dir, dict } = useLanguage()
-  const Arrow = dir === 'rtl' ? ArrowLeft : ArrowRight
-  const { guide, packages, journey, why, faq, cta } = extras
-  const wa = whatsappLink(dict.whatsapp.prefill)
+type Extras = DepartmentExtras
 
+function PackagesSection({ packages, wa }: { packages: Extras['packages']; wa: string }) {
   return (
-    <div>
-      <section className="mx-auto mt-16 max-w-4xl">
-        <H2>{guide.heading}</H2>
-        <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-          {guide.rows.map((r) => (
-            <li key={r.slug}>
-              <a href={lp(`/services/${deptSlug}/${r.slug}`)} className="orec-card lift flex min-h-14 items-center justify-between gap-3 rounded-2xl border border-border bg-card p-4 text-sm font-bold text-foreground hover:text-gold-2">
-                <span>{r.need}</span><Arrow className="h-4 w-4 shrink-0 text-gold" aria-hidden />
-              </a>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-5 text-center text-sm leading-loose text-muted-foreground">
-          {guide.note}{' '}
-          <a href={wa} target="_blank" rel="noopener noreferrer" className="font-bold text-gold-2 underline underline-offset-4">{guide.noteCta}</a>
-        </p>
-      </section>
-
-      <section className="mx-auto mt-20 max-w-6xl">
+      <section className="mx-auto mt-20 max-w-6xl rounded-[2rem] border-2 border-gold/60 bg-card/30 p-5 sm:p-8">
         <H2>{packages.heading}</H2>
         <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-loose text-muted-foreground">{packages.intro}</p>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
@@ -80,7 +58,11 @@ export function DepartmentExtrasView({ extras, deptSlug, title }: { extras: Depa
           <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-gold inline-flex min-h-12 items-center rounded-full px-8 text-sm font-extrabold">{packages.cta}</a>
         </div>
       </section>
+  )
+}
 
+function JourneySection({ journey }: { journey: Extras['journey'] }) {
+  return (
       <section className="mx-auto mt-20 max-w-4xl">
         <H2>{journey.heading}</H2>
         <ol className="mt-8 space-y-3">
@@ -92,7 +74,11 @@ export function DepartmentExtrasView({ extras, deptSlug, title }: { extras: Depa
           ))}
         </ol>
       </section>
+  )
+}
 
+function WhySection({ why }: { why: Extras['why'] }) {
+  return (
       <section className="mx-auto mt-20 max-w-4xl">
         <H2>{why.heading}</H2>
         <ul className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -103,6 +89,53 @@ export function DepartmentExtrasView({ extras, deptSlug, title }: { extras: Depa
           ))}
         </ul>
       </section>
+  )
+}
+
+/** Packages → journey → why us, reused in the departments that have no dedicated template content. */
+export function CommonExtrasView({ common }: { common: Pick<Extras, 'packages' | 'journey' | 'why'> }) {
+  const { dict } = useLanguage()
+  const wa = whatsappLink(dict.whatsapp.prefill)
+  return (
+    <div>
+      <PackagesSection packages={common.packages} wa={wa} />
+      <JourneySection journey={common.journey} />
+      <WhySection why={common.why} />
+    </div>
+  )
+}
+
+/** Client's department template: which service suits me → packages → journey → why us → results → FAQ → final CTA */
+export function DepartmentExtrasView({ extras, deptSlug, title }: { extras: DepartmentExtras; deptSlug: string; title: string }) {
+  const { lp, dir, dict } = useLanguage()
+  const Arrow = dir === 'rtl' ? ArrowLeft : ArrowRight
+  const { guide, packages, journey, why, faq, cta } = extras
+  const wa = whatsappLink(dict.whatsapp.prefill)
+
+  return (
+    <div>
+      <section className="mx-auto mt-16 max-w-4xl">
+        <H2>{guide.heading}</H2>
+        <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+          {guide.rows.map((r) => (
+            <li key={r.slug}>
+              <a href={lp(`/services/${deptSlug}/${r.slug}`)} className="orec-card lift flex min-h-14 items-center justify-between gap-3 rounded-2xl border border-border bg-card p-4 text-sm font-bold text-foreground hover:text-gold-2">
+                <span>{r.need}</span><Arrow className="h-4 w-4 shrink-0 text-gold" aria-hidden />
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-5 text-center text-sm leading-loose text-muted-foreground">
+          {guide.note}{' '}
+          <a href={wa} target="_blank" rel="noopener noreferrer" className="font-bold text-gold-2 underline underline-offset-4">{guide.noteCta}</a>
+        </p>
+      </section>
+
+      <PackagesSection packages={packages} wa={wa} />
+
+      <JourneySection journey={journey} />
+
+      <WhySection why={why} />
 
       <div className="-mx-4 mt-16 sm:-mx-6 lg:-mx-8"><ResultsGallery dept={deptSlug} /></div>
 
