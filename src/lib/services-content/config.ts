@@ -74,7 +74,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'otoplasty', en: 'Otoplasty', icon: '👂', group: 'face', image: '/services/cosmetic/otoplasty.jpg' },
       { slug: 'lip-aesthetics', en: 'Lip Aesthetics / Cheiloplasty', icon: '💋', group: 'face', image: '/services/cosmetic/lip-aesthetics.jpg', gallery: ['/services/cosmetic/lip-aesthetics-1.jpg', '/services/cosmetic/lip-aesthetics-2.jpg'] },
       { slug: 'neck-lift', en: 'Neck Lift / Platysmaplasty', icon: '🦢', group: 'face', image: '/services/cosmetic/neck-lift.jpg' },
-      { slug: 'blepharoplasty', en: 'Blepharoplasty / Eyelid Surgery', icon: '👀', group: 'face', image: '/services/cosmetic/blepharoplasty.jpg' },
+      { slug: 'blepharoplasty', en: 'Blepharoplasty / Eyelid Surgery', icon: '👀', group: 'face', image: '/services/cosmetic/blepharoplasty.jpg', gallery: ['/services/cosmetic/blepharoplasty-1.jpg', '/services/cosmetic/blepharoplasty-2.jpg'] },
       { slug: 'forehead-contouring', en: 'Forehead Reduction / Contouring', icon: '🪞', group: 'face', image: '/services/cosmetic/forehead-contouring.jpg' },
       { slug: 'genioplasty', en: 'Genioplasty / Chin Augmentation', icon: '🪨', group: 'face', image: '/services/cosmetic/genioplasty.jpg', gallery: ['/services/cosmetic/genioplasty-1.jpg', '/services/cosmetic/genioplasty-2.jpg'] },
       { slug: 'cheek-enhancement', en: 'Cheek Enhancement / Dimples', icon: '😊', group: 'face', image: '/services/cosmetic/cheek-enhancement.jpg' },
