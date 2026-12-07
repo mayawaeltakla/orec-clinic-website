@@ -71,7 +71,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'facelift', en: 'Facelift / Facial Aesthetics', icon: '⏳', group: 'face', image: '/services/cosmetic/facial-aesthetics.jpg' },
       { slug: 'brow-lift', en: 'Brow Lift', icon: '👁️', group: 'face', image: '/services/cosmetic/brow-lift.jpg', gallery: ['/services/cosmetic/brow-lift-1.jpg', '/services/cosmetic/brow-lift-2.jpg'] },
       { slug: 'rhinoplasty', en: 'Rhinoplasty', icon: '👃', group: 'face', image: '/services/cosmetic/rhinoplasty.jpg', gallery: ['/services/cosmetic/rhinoplasty-1.jpg', '/services/cosmetic/rhinoplasty-2.jpg'] },
-      { slug: 'otoplasty', en: 'Otoplasty', icon: '👂', group: 'face', image: '/services/cosmetic/otoplasty.jpg' },
+      { slug: 'otoplasty', en: 'Otoplasty', icon: '👂', group: 'face', image: '/services/cosmetic/otoplasty.jpg', gallery: ['/services/cosmetic/otoplasty-1.jpg', '/services/cosmetic/otoplasty-2.jpg'] },
       { slug: 'lip-aesthetics', en: 'Lip Aesthetics / Cheiloplasty', icon: '💋', group: 'face', image: '/services/cosmetic/lip-aesthetics.jpg', gallery: ['/services/cosmetic/lip-aesthetics-1.jpg', '/services/cosmetic/lip-aesthetics-2.jpg'] },
       { slug: 'neck-lift', en: 'Neck Lift / Platysmaplasty', icon: '🦢', group: 'face', image: '/services/cosmetic/neck-lift.jpg', gallery: ['/services/cosmetic/neck-lift-1.jpg', '/services/cosmetic/neck-lift-2.jpg'] },
       { slug: 'blepharoplasty', en: 'Blepharoplasty / Eyelid Surgery', icon: '👀', group: 'face', image: '/services/cosmetic/blepharoplasty.jpg', gallery: ['/services/cosmetic/blepharoplasty-1.jpg', '/services/cosmetic/blepharoplasty-2.jpg'] },
