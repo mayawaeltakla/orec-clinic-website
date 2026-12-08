@@ -202,5 +202,56 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "Die endgültige Lösung bei Haarausfall und erblicher Glatzenbildung mit FUE, DHI und Saphir: lebenslang dauerhaftes Ergebnis, das nach 10 bis 12 Monaten vollständig sichtbar ist.",
+      "beard-transplant": "Füllt Lücken an Kinn und Oberlippe oder schafft einen Bart, wo keiner wächst, mit DHI und Saphir: keine sichtbaren Löcher oder Narben, natürlich, durchgehend und dicht.",
+      "eyebrow-transplant": "Eine dauerhafte Lösung für volle, harmonische Augenbrauen mit Micro-DHI – statt temporärer Tätowierung oder Microblading."
+    },
+    "guideRows": [
+      {
+        "need": "Sie leiden unter Haarausfall, erblicher Glatzenbildung oder lichtem Haar auf der Kopfhaut",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "Ihr Bart wächst nicht oder hat unregelmäßige Lücken",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Ihre Augenbrauen sind durch übermäßiges Zupfen oder alte Narben dünn oder lückenhaft",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Wie lange dauert eine Transplantationssitzung?",
+        "a": "Eine Haartransplantation dauert je nach Anzahl der Follikel 5 bis 8 Stunden, eine Bart-Transplantation 3 bis 5 Stunden und eine Augenbrauen-Transplantation 2 bis 3 Stunden."
+      },
+      {
+        "q": "Ist der Eingriff schmerzhaft?",
+        "a": "Er erfolgt unter schmerzfreier örtlicher Betäubung. Bei der Haartransplantation setzen wir Druck-Anästhesiegeräte (ohne Nadeln) für Patienten mit Nadelphobie ein."
+      },
+      {
+        "q": "Fallen die verpflanzten Haare wieder aus?",
+        "a": "Die Follikel der Spenderzone sind resistent gegen das Hormon DHT, das Glatzenbildung verursacht, daher halten die verpflanzten Haare ein Leben lang. Der vorübergehende Haarausfall (Shock Loss) zwischen dem 1. und 3. Monat ist eine normale Phase und ein Zeichen für den Beginn eines neuen Wachstumszyklus."
+      },
+      {
+        "q": "Wann zeigt sich das Endergebnis?",
+        "a": "Auf der Kopfhaut beginnt das echte, dichte Wachstum ab dem 4. Monat, das volle Ergebnis zeigt sich nach 10 bis 12 Monaten. Beim Bart kehrt das Wachstum in voller Dichte ab dem 5. Monat zurück, nach 6 Monaten kann er normal rasiert werden."
+      },
+      {
+        "q": "Wie lange dauert die Erholung?",
+        "a": "Auf der Kopfhaut fallen die kleinen Krusten um die Follikel innerhalb von 10 bis 14 Tagen durch eine medizinische Wäsche in der Klinik ab. Beim Bart verschwinden die kleinen roten Punkte in 5 bis 7 Tagen, bei den Augenbrauen klingt die leichte Schwellung um das Auge in 3 bis 4 Tagen ab."
+      },
+      {
+        "q": "Was ist der Unterschied zwischen FUE, DHI und Saphir?",
+        "a": "FUE entnimmt die Follikel einzeln mit mikrometergenauer Präzision und hinterlässt keine linearen Narben. DHI verbindet das Öffnen der Kanäle und das Einsetzen in einem Schritt und steuert Winkel und Richtung jedes Haares. Saphir öffnet mit Saphirklingen kleinere, dichter liegende Kanäle, sodass die Haut schneller heilt und die Dichte steigt."
+      },
+      {
+        "q": "Ist eine Haartransplantation für Frauen geeignet?",
+        "a": "Ja. Die DHI-Technik eignet sich für Frauen, da der Kopf nicht komplett rasiert werden muss."
+      }
+    ]
   }
 }

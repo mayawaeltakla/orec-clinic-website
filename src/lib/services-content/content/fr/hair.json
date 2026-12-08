@@ -202,5 +202,56 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "La solution définitive contre la chute des cheveux et la calvitie génétique grâce aux techniques FUE, DHI et Saphir : résultat permanent à vie, pleinement visible en 10 à 12 mois.",
+      "beard-transplant": "Comble les vides du menton et de la moustache ou crée une barbe là où elle ne pousse pas, avec DHI et Saphir : sans trous ni cicatrices visibles, pour un rendu naturel, continu et dense.",
+      "eyebrow-transplant": "Une solution permanente pour des sourcils pleins et harmonieux avec la Micro-DHI, qui remplace le tatouage et le microblading temporaires."
+    },
+    "guideRows": [
+      {
+        "need": "Vous souffrez de chute de cheveux, de calvitie génétique ou d’un amincissement du cuir chevelu",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "Votre barbe ne pousse pas ou présente des vides irréguliers",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Vos sourcils sont clairsemés à cause d’épilations excessives ou de cicatrices anciennes",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Combien de temps dure la séance de greffe ?",
+        "a": "La greffe de cheveux dure de 5 à 8 heures selon le nombre de follicules, celle de la barbe de 3 à 5 heures et celle des sourcils de 2 à 3 heures."
+      },
+      {
+        "q": "L’intervention est-elle douloureuse ?",
+        "a": "Elle se déroule sous anesthésie locale sans douleur. Pour la greffe de cheveux, nous utilisons des dispositifs d’anesthésie par pression (sans aiguille) pour les patients ayant la phobie des aiguilles."
+      },
+      {
+        "q": "Les cheveux greffés retombent-ils ?",
+        "a": "Les follicules de la zone donneuse sont résistants à l’hormone DHT responsable de la calvitie ; les cheveux greffés durent donc toute la vie. La chute temporaire (shock loss) entre le 1er et le 3e mois est une phase normale et le signe qu’un nouveau cycle de croissance commence."
+      },
+      {
+        "q": "Quand le résultat final apparaît-il ?",
+        "a": "Sur le cuir chevelu, la vraie pousse dense commence à partir du 4e mois et le résultat complet apparaît en 10 à 12 mois. Pour la barbe, la pousse à pleine densité revient à partir du 5e mois et elle peut être rasée normalement après 6 mois."
+      },
+      {
+        "q": "Combien de temps dure la convalescence ?",
+        "a": "Sur le cuir chevelu, les petites croûtes autour des follicules tombent en 10 à 14 jours grâce à un lavage médical à la clinique. Pour la barbe, les petits points rouges disparaissent en 5 à 7 jours, et pour les sourcils le léger gonflement autour de l’œil disparaît en 3 à 4 jours."
+      },
+      {
+        "q": "Quelle est la différence entre FUE, DHI et Saphir ?",
+        "a": "La FUE prélève les follicules un par un avec une précision micrométrique sans cicatrices linéaires. La DHI combine l’ouverture des canaux et l’implantation en une seule étape et contrôle l’angle et la direction de chaque cheveu. La technique Saphir ouvre des canaux plus petits et plus rapprochés avec des lames en saphir : la peau cicatrise plus vite et la densité augmente."
+      },
+      {
+        "q": "La greffe de cheveux convient-elle aux femmes ?",
+        "a": "Oui. La technique DHI convient aux femmes car elle ne nécessite pas de raser toute la tête."
+      }
+    ]
   }
 }

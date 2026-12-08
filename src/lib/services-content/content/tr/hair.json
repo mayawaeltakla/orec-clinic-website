@@ -202,5 +202,56 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "FUE, DHI ve Safir teknikleriyle saç dökülmesi ve genetik kellik için kesin çözüm: ömür boyu kalıcı sonuç, tamamı 10 ila 12 ay içinde ortaya çıkar.",
+      "beard-transplant": "DHI ve Safir ile çene ve bıyıktaki boşlukları doldurur veya hiç çıkmayan sakalı oluşturur: görünür delik veya iz bırakmadan doğal, bütünlüklü ve gür bir görünüm.",
+      "eyebrow-transplant": "Micro-DHI ile dolgun ve uyumlu kaşlar için kalıcı çözüm; geçici dövme ve microblading ihtiyacını ortadan kaldırır."
+    },
+    "guideRows": [
+      {
+        "need": "Saç dökülmesi, genetik kellik veya saçlı deride incelme yaşıyorsunuz",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "Sakalınız çıkmıyor veya düzensiz boşluklar var",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Kaşlarınız aşırı alma veya eski izler nedeniyle seyrek ya da kesik kesik",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Ekim seansı ne kadar sürer?",
+        "a": "Saç ekimi greft sayısına bağlı olarak 5 ila 8 saat, sakal ekimi 3 ila 5 saat, kaş ekimi ise 2 ila 3 saat sürer."
+      },
+      {
+        "q": "İşlem ağrılı mı?",
+        "a": "Ağrısız lokal anestezi altında yapılır. Saç ekiminde iğne fobisi olan hastalar için basınçlı (iğnesiz) anestezi cihazları kullanıyoruz."
+      },
+      {
+        "q": "Ekilen saçlar tekrar döküler mi?",
+        "a": "Verici bölgedeki foliküller, kelliğe neden olan DHT hormonuna dirençlidir; bu nedenle ekilen saçlar ömür boyu kalır. 1. ay ile 3. ay arasındaki geçici dökülme (shock loss) normal bir evredir ve yeni bir büyüme döngüsünün başladığını gösterir."
+      },
+      {
+        "q": "Nihai sonuç ne zaman görülür?",
+        "a": "Saçlı deride gerçek ve gür büyüme 4. aydan itibaren başlar, tam sonuç 10 ila 12 ay içinde ortaya çıkar. Sakalda tam yoğunluktaki büyüme 5. aydan itibaren geri gelir ve 6 ay sonra normal şekilde tıraş edilebilir."
+      },
+      {
+        "q": "İyileşme süreci ne kadar sürer?",
+        "a": "Saçlı deride foliküllerin etrafındaki küçük kabuklar, klinikte yapılan tıbbi yıkamayla 10 ila 14 günde dökülür. Sakalda kırmızı noktalar 5 ila 7 günde kaybolur; kaşlarda göz çevresindeki hafif şişlik 3 ila 4 günde iner."
+      },
+      {
+        "q": "FUE, DHI ve Safir arasındaki fark nedir?",
+        "a": "FUE, folikülleri mikron hassasiyetiyle tek tek alır ve çizgisel iz bırakmaz. DHI, kanal açma ve ekimi tek adımda birleştirir ve her kılın açısını ve yönünü kontrol eder. Safir, safir bıçaklarla daha küçük ve daha sık kanallar açar; böylece cilt daha hızlı iyileşir ve yoğunluk artar."
+      },
+      {
+        "q": "Saç ekimi kadınlara uygun mu?",
+        "a": "Evet. DHI tekniği, tüm başın tıraş edilmesini gerektirmediği için kadınlara uygundur."
+      }
+    ]
   }
 }
