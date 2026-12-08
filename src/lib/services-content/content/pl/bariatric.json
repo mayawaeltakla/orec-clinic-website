@@ -219,5 +219,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "Pierwszy wybór na świecie przy ciężkiej otyłości, gdy tradycyjne metody zawiodły: zaawansowana laparoskopia dla najszybszej rekonwalescencji i najmniejszego bólu.",
+      "gastric-bypass": "Najsilniejsza opcja przy otyłości z cukrzycą typu 2 lub ciężkim refluksem: mniejszy żołądek połączony z ograniczonym wchłanianiem.",
+      "gastric-balloon": "Odchudzanie bez operacji przy nadwadze 15–30 kg – rozwiązanie tymczasowe, które nie zmienia trwale anatomii układu pokarmowego.",
+      "gastric-botox": "Prosty zabieg niechirurgiczny ograniczający apetyt i spowalniający trawienie przy niewielkiej lub umiarkowanej nadwadze."
+    },
+    "guideRows": [
+      {
+        "need": "Masz ciężką otyłość, a tradycyjne metody nie pomogły",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "Twoja otyłość towarzyszy cukrzycy typu 2 lub ciężkiemu refluksowi",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "Masz 15–30 kg nadwagi i boisz się operacji",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Twoja nadwaga jest niewielka lub umiarkowana (BMI od 27 do 35) albo ciągły głód uniemożliwia trzymanie diety",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Ile trwa każdy zabieg?",
+        "a": "Rękawowa resekcja żołądka trwa 45–60 minut w znieczuleniu ogólnym. Bypass żołądkowy trwa około półtorej do dwóch godzin laparoskopowo w znieczuleniu ogólnym. Botoks żołądka trwa 15–20 minut, a do pracy można wrócić w ciągu godziny. Klasyczny balon endoskopowy trwa około 15 minut w lekkiej sedacji."
+      },
+      {
+        "q": "Czy jest opcja bez operacji?",
+        "a": "Tak. Balon żołądkowy przy nadwadze 15–30 kg oraz botoks żołądka przy BMI od 27 do 35. Co będzie dla Ciebie najlepsze, zdecyduje lekarz po ocenie Twojego przypadku."
+      },
+      {
+        "q": "Jaka jest różnica między rękawem a bypassem?",
+        "a": "Przy rękawie usuwa się około 75–80% żołądka, w tym komórki wytwarzające hormon głodu (grelinę). Bypass łączy mały zbiorniczek żołądkowy z ominięciem części jelita, by ograniczyć wchłanianie, i szczególnie nadaje się przy cukrzycy typu 2 i ciężkim refluksie."
+      },
+      {
+        "q": "Jak długo balon pozostaje w żołądku?",
+        "a": "Balon kapsułkowy (Elipse) rozpada się samoczynnie i wydala naturalnie po 4 miesiącach. Balon klasyczny usuwa się endoskopowo po 6 miesiącach lub roku, zależnie od typu, w lekkiej sedacji i bezboleśnie."
+      },
+      {
+        "q": "Jaka jest dieta po rękawie?",
+        "a": "Stopniowa dieta pod nadzorem naszego dietetyka: w tygodniach 1–2 tylko klarowne płyny, w tygodniach 3–4 pokarmy miksowane i rozdrobnione, a od drugiego miesiąca stopniowo dobrze przeżuwane pokarmy stałe."
+      },
+      {
+        "q": "Jakie są ryzyka i jak ich unikacie?",
+        "a": "Przy rękawie wykonujemy podwójny test barwnikowy na sali operacyjnej i ręcznie zszywamy linię zszywek dla większego bezpieczeństwa, a dla zapobiegania zakrzepom podajemy leki rozrzedzające krew i pończochy uciskowe. Przy bypassie uczymy organizować posiłki i wymagamy regularnych suplementów i witamin do końca życia. Przy balonie podajemy leki przeciw nudnościom, kwasowości i skurczom, aby łatwiej przejść pierwsze trzy dni."
+      },
+      {
+        "q": "Kiedy botoks żołądka zaczyna działać i jak długo trwa?",
+        "a": "Zaczyna stopniowo wpływać na apetyt po 3–4 dniach od wstrzyknięcia i działa 5–6 miesięcy, zanim naturalnie się rozłoży – to dobry czas na wypracowanie zdrowego stylu życia."
+      }
+    ]
   }
 }

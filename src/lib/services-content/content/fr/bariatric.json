@@ -219,5 +219,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "Le premier choix dans le monde pour l’obésité sévère lorsque les méthodes traditionnelles ont échoué, par cœlioscopie avancée pour une récupération rapide et moins de douleur.",
+      "gastric-bypass": "L’option la plus puissante pour l’obésité associée à un diabète de type 2 ou à un reflux acide sévère, combinant un estomac plus petit et une absorption réduite.",
+      "gastric-balloon": "Perte de poids sans chirurgie pour un excès de 15 à 30 kg : une solution temporaire qui ne modifie pas durablement l’anatomie digestive.",
+      "gastric-botox": "Procédure simple non chirurgicale qui freine l’appétit et ralentit la digestion en cas de surpoids léger à modéré."
+    },
+    "guideRows": [
+      {
+        "need": "Vous souffrez d’obésité sévère et les méthodes traditionnelles n’ont pas fonctionné",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "Votre obésité s’accompagne d’un diabète de type 2 ou d’un reflux acide sévère",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "Vous avez 15 à 30 kg de poids en excès et craignez la chirurgie",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Votre surpoids est léger à modéré (IMC entre 27 et 35) ou une faim constante vous empêche de suivre un régime",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Combien de temps dure chaque intervention ?",
+        "a": "La sleeve gastrectomie dure de 45 à 60 minutes sous anesthésie générale. Le bypass gastrique dure environ une heure et demie à deux heures par cœlioscopie sous anesthésie générale. Le Botox gastrique dure de 15 à 20 minutes et vous pouvez reprendre le travail dans l’heure. Le ballon classique par endoscopie dure environ 15 minutes sous sédation légère."
+      },
+      {
+        "q": "Existe-t-il une option sans chirurgie ?",
+        "a": "Oui. Le ballon gastrique pour un excès de 15 à 30 kg, et le Botox gastrique pour un IMC entre 27 et 35. Votre médecin détermine ce qui vous convient après avoir évalué votre cas."
+      },
+      {
+        "q": "Quelle différence entre la sleeve et le bypass ?",
+        "a": "Dans la sleeve, environ 75 % à 80 % de l’estomac est retiré, y compris les cellules qui produisent l’hormone de la faim (ghréline). Le bypass associe une petite poche gastrique au contournement d’une partie de l’intestin pour réduire l’absorption, et convient particulièrement au diabète de type 2 et au reflux acide sévère."
+      },
+      {
+        "q": "Combien de temps le ballon gastrique reste-t-il en place ?",
+        "a": "Le ballon à capsule intelligente (Elipse) se dégrade seul et est éliminé naturellement après 4 mois. Le ballon classique est retiré par endoscopie après 6 mois ou un an selon son type, sous sédation légère et sans douleur."
+      },
+      {
+        "q": "Quelle alimentation après une sleeve ?",
+        "a": "Un régime progressif supervisé par notre diététicien : uniquement des liquides clairs les semaines 1 et 2, puis des aliments mixés et moulus les semaines 3 et 4, puis des aliments solides bien mâchés progressivement à partir du deuxième mois."
+      },
+      {
+        "q": "Quels sont les risques et comment les évitez-vous ?",
+        "a": "Pour la sleeve, nous réalisons un double test au colorant au bloc opératoire et suturons à la main la ligne d’agrafes pour plus de sécurité, et nous donnons des anticoagulants et des bas de contention pour prévenir les caillots. Pour le bypass, nous vous apprenons à organiser vos repas et exigeons des compléments et vitamines réguliers à vie. Pour le ballon, nous donnons des médicaments contre les nausées, l’acidité et les spasmes pour passer les trois premiers jours."
+      },
+      {
+        "q": "Quand le Botox gastrique agit-il et combien de temps dure-t-il ?",
+        "a": "Il agit progressivement sur l’appétit 3 à 4 jours après l’injection et dure de 5 à 6 mois avant de se dégrader naturellement, une période adaptée pour adopter un mode de vie sain."
+      }
+    ]
   }
 }

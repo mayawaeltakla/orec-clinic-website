@@ -219,5 +219,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "La primera opción a nivel mundial para la obesidad severa cuando los métodos tradicionales han fallado, por laparoscopia avanzada para la recuperación más rápida y el menor dolor.",
+      "gastric-bypass": "La opción más potente para la obesidad con diabetes tipo 2 o reflujo ácido grave, que combina un estómago más pequeño con menor absorción.",
+      "gastric-balloon": "Pérdida de peso sin cirugía para un exceso de 15 a 30 kg: una solución temporal que no cambia de forma permanente la anatomía digestiva.",
+      "gastric-botox": "Procedimiento sencillo no quirúrgico que frena el apetito y ralentiza la digestión en casos de sobrepeso leve a moderado."
+    },
+    "guideRows": [
+      {
+        "need": "Tienes obesidad severa y los métodos tradicionales no han funcionado",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "Tu obesidad viene acompañada de diabetes tipo 2 o reflujo ácido grave",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "Tienes de 15 a 30 kg de exceso de peso y temes a la cirugía",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Tu sobrepeso es leve o moderado (IMC entre 27 y 35) o el hambre constante te impide seguir una dieta",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "¿Cuánto dura cada procedimiento?",
+        "a": "La gastrectomía en manga dura de 45 a 60 minutos con anestesia general. El bypass gástrico dura de una hora y media a dos horas por laparoscopia con anestesia general. El Botox gástrico dura de 15 a 20 minutos y puedes volver al trabajo en una hora. El balón clásico por endoscopia dura unos 15 minutos con sedación ligera."
+      },
+      {
+        "q": "¿Hay una opción sin cirugía?",
+        "a": "Sí. El balón gástrico para un exceso de 15 a 30 kg y el Botox gástrico para un IMC entre 27 y 35. El médico decide qué te conviene tras evaluar tu caso."
+      },
+      {
+        "q": "¿Qué diferencia hay entre la manga y el bypass?",
+        "a": "En la manga se extirpa entre el 75% y el 80% del estómago, incluidas las células que producen la hormona del hambre (grelina). El bypass combina una pequeña bolsa gástrica con la omisión de parte del intestino para reducir la absorción, y es especialmente adecuado para la diabetes tipo 2 y el reflujo ácido grave."
+      },
+      {
+        "q": "¿Cuánto tiempo permanece el balón gástrico?",
+        "a": "El balón de cápsula inteligente (Elipse) se degrada solo y se elimina de forma natural a los 4 meses. El balón clásico se retira por endoscopia a los 6 meses o al año según su tipo, con sedación ligera y sin dolor."
+      },
+      {
+        "q": "¿Cuál es la dieta tras la manga?",
+        "a": "Una dieta gradual supervisada por nuestro nutricionista: solo líquidos claros en las semanas 1 y 2, alimentos triturados y en puré en las semanas 3 y 4, y después alimentos sólidos bien masticados de forma progresiva desde el segundo mes."
+      },
+      {
+        "q": "¿Cuáles son los riesgos y cómo los evitan?",
+        "a": "En la manga realizamos una doble prueba de colorante en quirófano y suturamos a mano sobre la línea de grapas para mayor seguridad, y damos anticoagulantes y medias de compresión para prevenir coágulos. En el bypass te enseñamos a organizar tus comidas y exigimos suplementos y vitaminas periódicos de por vida. En el balón damos medicación contra las náuseas, la acidez y los espasmos para superar los tres primeros días."
+      },
+      {
+        "q": "¿Cuándo empieza a actuar el Botox gástrico y cuánto dura?",
+        "a": "Empieza a actuar sobre el apetito gradualmente a los 3 o 4 días de la inyección y dura de 5 a 6 meses antes de degradarse de forma natural, un periodo adecuado para adquirir un estilo de vida saludable."
+      }
+    ]
   }
 }
