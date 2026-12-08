@@ -83,6 +83,8 @@ export interface DepartmentContent {
   /** Keyed by sub-service slug — must cover every slug in config.ts */
   services: Record<string, SubServiceContent>
   extras?: DepartmentExtras
+  /** Department-specific guide rows, card blurbs and FAQ — merged with the shared template into `extras` by the loader */
+  own?: { serviceBlurbs: Record<string, string>; guideRows: { need: string; slug: string }[]; faqItems: FaqItem[] }
   /** Packages / journey / why-us reused from the dental template (set by the loader) */
   common?: Pick<DepartmentExtras, 'packages' | 'journey' | 'why'>
 }

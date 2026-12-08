@@ -220,5 +220,56 @@
         ]
       }
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "La solución definitiva para la caída del cabello y la calvicie genética con técnicas FUE, DHI y Zafiro: resultado permanente de por vida que se aprecia por completo en 10 a 12 meses.",
+      "beard-transplant": "Rellena huecos de la barbilla y el bigote o crea una barba donde no crece, con DHI y Zafiro: sin agujeros ni cicatrices visibles y con un aspecto natural, continuo y denso.",
+      "eyebrow-transplant": "Solución permanente para unas cejas llenas y armónicas con Micro-DHI, que sustituye al tatuaje y al microblading temporales."
+    },
+    "guideRows": [
+      {
+        "need": "Sufres caída del cabello, calvicie genética o adelgazamiento del cuero cabelludo",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "Tu barba no crece o tiene huecos irregulares",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Tus cejas son finas o poco pobladas por depilación excesiva o cicatrices antiguas",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "¿Cuánto dura la sesión de trasplante?",
+        "a": "El trasplante de cabello dura de 5 a 8 horas según el número de folículos, el de barba de 3 a 5 horas y el de cejas de 2 a 3 horas."
+      },
+      {
+        "q": "¿Es doloroso el procedimiento?",
+        "a": "Se realiza con anestesia local sin dolor. En el trasplante capilar usamos dispositivos de anestesia por presión (sin agujas) para pacientes con fobia a las agujas."
+      },
+      {
+        "q": "¿Vuelve a caerse el cabello trasplantado?",
+        "a": "Los folículos de la zona donante son resistentes a la hormona DHT que causa la calvicie, por lo que el cabello trasplantado dura toda la vida. La caída temporal (shock loss) entre el mes 1 y el 3 es una fase normal y señal de que empieza un nuevo ciclo de crecimiento."
+      },
+      {
+        "q": "¿Cuándo aparece el resultado final?",
+        "a": "En el cuero cabelludo, el crecimiento real y denso empieza a partir del mes 4 y el resultado completo aparece en 10 a 12 meses. En la barba, el crecimiento con plena densidad vuelve desde el mes 5 y puede afeitarse con normalidad a los 6 meses."
+      },
+      {
+        "q": "¿Cuánto dura la recuperación?",
+        "a": "En el cuero cabelludo, las pequeñas costras alrededor de los folículos se caen en 10 a 14 días con un lavado médico en la clínica. En la barba, los puntos rojos desaparecen en 5 a 7 días, y en las cejas la ligera hinchazón alrededor del ojo baja en 3 a 4 días."
+      },
+      {
+        "q": "¿Qué diferencia hay entre FUE, DHI y Zafiro?",
+        "a": "FUE extrae los folículos uno a uno con precisión micrométrica sin dejar cicatrices lineales. DHI combina la apertura de canales y la implantación en un solo paso y controla el ángulo y la dirección de cada pelo. Zafiro abre canales más pequeños y próximos con cuchillas de zafiro, por lo que la piel cicatriza más rápido y aumenta la densidad."
+      },
+      {
+        "q": "¿Es adecuado el trasplante capilar para mujeres?",
+        "a": "Sí. La técnica DHI es adecuada para mujeres porque no requiere rasurar toda la cabeza."
+      }
+    ]
   }
 }

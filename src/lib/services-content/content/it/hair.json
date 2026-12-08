@@ -220,5 +220,56 @@
         ]
       }
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "La soluzione definitiva per la caduta dei capelli e la calvizie genetica con le tecniche FUE, DHI e Zaffiro: risultato permanente a vita, pienamente visibile in 10-12 mesi.",
+      "beard-transplant": "Riempie i vuoti di mento e baffi o crea una barba dove non cresce, con DHI e Zaffiro: nessun foro o cicatrice visibile, aspetto naturale, continuo e folto.",
+      "eyebrow-transplant": "Una soluzione permanente per sopracciglia piene e armoniose con Micro-DHI, al posto di tatuaggio e microblading temporanei."
+    },
+    "guideRows": [
+      {
+        "need": "Soffri di caduta dei capelli, calvizie genetica o diradamento del cuoio capelluto",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "La tua barba non cresce o presenta vuoti irregolari",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Le tue sopracciglia sono rade o a chiazze per eccessiva depilazione o cicatrici vecchie",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Quanto dura la seduta di trapianto?",
+        "a": "Il trapianto di capelli dura da 5 a 8 ore in base al numero di follicoli, quello della barba da 3 a 5 ore e quello delle sopracciglia da 2 a 3 ore."
+      },
+      {
+        "q": "La procedura è dolorosa?",
+        "a": "Si esegue in anestesia locale indolore. Nel trapianto di capelli usiamo dispositivi di anestesia a pressione (senza aghi) per i pazienti con fobia degli aghi."
+      },
+      {
+        "q": "I capelli trapiantati cadono di nuovo?",
+        "a": "I follicoli della zona donatrice sono resistenti all’ormone DHT responsabile della calvizie, quindi i capelli trapiantati durano per tutta la vita. La caduta temporanea (shock loss) tra il 1° e il 3° mese è una fase normale e segno che inizia un nuovo ciclo di crescita."
+      },
+      {
+        "q": "Quando compare il risultato finale?",
+        "a": "Sul cuoio capelluto la vera crescita folta inizia dal 4° mese e il risultato completo si vede in 10-12 mesi. Per la barba, la crescita a piena densità torna dal 5° mese e può essere rasata normalmente dopo 6 mesi."
+      },
+      {
+        "q": "Quanto dura la convalescenza?",
+        "a": "Sul cuoio capelluto, le piccole croste intorno ai follicoli cadono in 10-14 giorni con un lavaggio medico in clinica. Per la barba, i piccoli puntini rossi scompaiono in 5-7 giorni e, per le sopracciglia, il lieve gonfiore intorno all’occhio si riduce in 3-4 giorni."
+      },
+      {
+        "q": "Che differenza c’è tra FUE, DHI e Zaffiro?",
+        "a": "La FUE estrae i follicoli uno a uno con precisione micrometrica senza lasciare cicatrici lineari. La DHI unisce l’apertura dei canali e l’impianto in un solo passaggio e controlla angolo e direzione di ogni capello. La tecnica Zaffiro apre canali più piccoli e ravvicinati con lame di zaffiro: la pelle guarisce più in fretta e la densità aumenta."
+      },
+      {
+        "q": "Il trapianto di capelli è adatto alle donne?",
+        "a": "Sì. La tecnica DHI è adatta alle donne perché non richiede di rasare tutta la testa."
+      }
+    ]
   }
 }

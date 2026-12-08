@@ -220,5 +220,56 @@
         ]
       }
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "Ostateczne rozwiązanie wypadania włosów i dziedzicznej łysiny technikami FUE, DHI i Szafir: trwały, dożywotni efekt, w pełni widoczny po 10–12 miesiącach.",
+      "beard-transplant": "Wypełnia luki na brodzie i wąsach lub tworzy brodę tam, gdzie nie rośnie, technikami DHI i Szafir: bez widocznych otworów i blizn, naturalnie, ciągle i gęsto.",
+      "eyebrow-transplant": "Trwałe rozwiązanie dla pełnych, harmonijnych brwi techniką Micro-DHI, zamiast tymczasowego tatuażu i microbladingu."
+    },
+    "guideRows": [
+      {
+        "need": "Cierpisz z powodu wypadania włosów, dziedzicznej łysiny lub przerzedzenia skóry głowy",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "Twoja broda nie rośnie lub ma nierówne luki",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Twoje brwi są rzadkie lub nierówne przez nadmierne wyskubywanie albo dawne blizny",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Ile trwa sesja przeszczepu?",
+        "a": "Przeszczep włosów na głowie trwa 5–8 godzin w zależności od liczby cebulek, przeszczep brody 3–5 godzin, a brwi 2–3 godziny."
+      },
+      {
+        "q": "Czy zabieg jest bolesny?",
+        "a": "Wykonuje się go w bezbolesnym znieczuleniu miejscowym. Przy przeszczepie włosów na głowie używamy urządzeń do znieczulenia ciśnieniowego (bez igieł) dla pacjentów z fobią igieł."
+      },
+      {
+        "q": "Czy przeszczepione włosy znowu wypadają?",
+        "a": "Cebulki ze strefy dawczej są odporne na hormon DHT powodujący łysienie, dlatego przeszczepione włosy zostają na całe życie. Tymczasowe wypadanie (shock loss) między 1. a 3. miesiącem to normalna faza i znak rozpoczęcia nowego cyklu wzrostu."
+      },
+      {
+        "q": "Kiedy pojawia się efekt końcowy?",
+        "a": "Na skórze głowy prawdziwy, gęsty wzrost zaczyna się od 4. miesiąca, a pełny efekt widać po 10–12 miesiącach. W przypadku brody wzrost w pełnej gęstości wraca od 5. miesiąca i po 6 miesiącach można ją normalnie golić."
+      },
+      {
+        "q": "Jak długo trwa rekonwalescencja?",
+        "a": "Na skórze głowy małe strupki wokół cebulek odpadają w ciągu 10–14 dni dzięki medycznemu myciu w klinice. W brodzie czerwone punkciki znikają w ciągu 5–7 dni, a przy brwiach lekki obrzęk wokół oka ustępuje w ciągu 3–4 dni."
+      },
+      {
+        "q": "Jaka jest różnica między FUE, DHI i Szafirem?",
+        "a": "FUE pobiera cebulki pojedynczo z mikronową precyzją, bez liniowych blizn. DHI łączy otwieranie kanałów i wszczepianie w jednym kroku i kontroluje kąt oraz kierunek każdego włosa. Szafir otwiera mniejsze, gęściej ułożone kanały szafirowymi ostrzami, dzięki czemu skóra goi się szybciej, a gęstość rośnie."
+      },
+      {
+        "q": "Czy przeszczep włosów jest odpowiedni dla kobiet?",
+        "a": "Tak. Technika DHI jest odpowiednia dla kobiet, ponieważ nie wymaga golenia całej głowy."
+      }
+    ]
   }
 }
