@@ -89,7 +89,16 @@
             "Vermeidung anstrengender körperlicher Aktivitäten und direkter Sonneneinstrahlung für mindestens einen Monat."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Lassen sich mehrere Eingriffe kombinieren?",
+            "a": "In manchen Fällen ja. Ein Halslifting wird zum Beispiel häufig mit einem Facelifting kombiniert, um ein rundum jugendliches Ergebnis zu erzielen. Das entscheidet Ihr Arzt nach der Beurteilung Ihres Falls."
+          }
+        ]
+      }
     },
     "brow-lift": {
       "title": "Augenbrauenstraffung",
@@ -200,7 +209,16 @@
             "Mindestens zwei Monate lang auf Seh- oder Sonnenbrillen verzichten, um Druck auf die Nasenknochen zu vermeiden."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Werden die Operationen unter Vollnarkose durchgeführt?",
+            "a": "Das hängt vom Eingriff und von Ihrem Fall ab. Eine Nasenkorrektur dauert beispielsweise 2 bis 3 Stunden unter Vollnarkose, während Ohrenkorrekturen bei Erwachsenen und die Augenbrauentransplantation in lokaler Betäubung möglich sind. Ihr Arzt entscheidet, was für Sie am besten geeignet ist."
+          }
+        ]
+      }
     },
     "otoplasty": {
       "title": "Otoplastik (Ohrenkorrektur)",
@@ -251,7 +269,16 @@
             "Die Genesung verläuft sehr schnell; die Rückkehr zur Arbeit oder zum Studium ist bereits nach wenigen Tagen möglich."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Werden die Operationen unter Vollnarkose durchgeführt?",
+            "a": "Das hängt vom Eingriff und von Ihrem Fall ab. Eine Nasenkorrektur dauert beispielsweise 2 bis 3 Stunden unter Vollnarkose, während Ohrenkorrekturen bei Erwachsenen und die Augenbrauentransplantation in lokaler Betäubung möglich sind. Ihr Arzt entscheidet, was für Sie am besten geeignet ist."
+          }
+        ]
+      }
     },
     "lip-aesthetics": {
       "title": "Lippenästhetik",
@@ -347,7 +374,16 @@
             "Vermeiden Sie scharfes Nach unten Beugen des Halses (z. B. langes Telefonieren) während der ersten zwei Wochen nach dem Eingriff."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Lassen sich mehrere Eingriffe kombinieren?",
+            "a": "In manchen Fällen ja. Ein Halslifting wird zum Beispiel häufig mit einem Facelifting kombiniert, um ein rundum jugendliches Ergebnis zu erzielen. Das entscheidet Ihr Arzt nach der Beurteilung Ihres Falls."
+          }
+        ]
+      }
     },
     "blepharoplasty": {
       "title": "Augenlidstraffung",

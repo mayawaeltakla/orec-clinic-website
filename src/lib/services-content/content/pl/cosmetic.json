@@ -89,7 +89,16 @@
             "Unikanie intensywnego wysiłku fizycznego i bezpośredniej ekspozycji na słońce przez co najmniej miesiąc."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy można łączyć kilka zabiegów?",
+            "a": "W niektórych przypadkach tak. Na przykład lifting szyi często łączy się z liftingiem twarzy, aby uzyskać spójny, odmłodzony efekt. Decyduje o tym lekarz po ocenie Twojego przypadku."
+          }
+        ]
+      }
     },
     "brow-lift": {
       "title": "Lifting brwi",
@@ -200,7 +209,16 @@
             "Całkowita rezygnacja z noszenia okularów korekcyjnych lub przeciwsłonecznych przez co najmniej dwa miesiące, aby nie uciskać kości nosa."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy operacje wykonuje się w znieczuleniu ogólnym?",
+            "a": "Zależy to od zabiegu i Twojego przypadku. Rynoplastyka trwa na przykład od 2 do 3 godzin w znieczuleniu ogólnym, natomiast korekcję uszu u dorosłych i przeszczep brwi można wykonać w znieczuleniu miejscowym. Lekarz zdecyduje, co będzie dla Ciebie najlepsze."
+          }
+        ]
+      }
     },
     "otoplasty": {
       "title": "Otoplastyka (plastyka uszu)",
@@ -251,7 +269,16 @@
             "Rekonwalescencja jest bardzo szybka — powrót do pracy lub szkoły możliwy jest po kilku dniach."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy operacje wykonuje się w znieczuleniu ogólnym?",
+            "a": "Zależy to od zabiegu i Twojego przypadku. Rynoplastyka trwa na przykład od 2 do 3 godzin w znieczuleniu ogólnym, natomiast korekcję uszu u dorosłych i przeszczep brwi można wykonać w znieczuleniu miejscowym. Lekarz zdecyduje, co będzie dla Ciebie najlepsze."
+          }
+        ]
+      }
     },
     "lip-aesthetics": {
       "title": "Estetyka ust",
@@ -347,7 +374,16 @@
             "Unikanie gwałtownego pochylania głowy w dół (np. długiego używania telefonu) przez pierwsze dwa tygodnie po zabiegu."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy można łączyć kilka zabiegów?",
+            "a": "W niektórych przypadkach tak. Na przykład lifting szyi często łączy się z liftingiem twarzy, aby uzyskać spójny, odmłodzony efekt. Decyduje o tym lekarz po ocenie Twojego przypadku."
+          }
+        ]
+      }
     },
     "blepharoplasty": {
       "title": "Blefaroplastyka (plastyka powiek)",

@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cuánto tiempo permanece el balón gástrico en el estómago?",
+            "a": "El balón se retira a los 6 meses o al año, según su tipo, mediante un endoscopio médico, con sedación ligera y sin dolor."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Botox Gástrico",

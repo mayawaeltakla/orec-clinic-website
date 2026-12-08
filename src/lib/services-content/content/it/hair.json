@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Quando si vedono i risultati di un trapianto di capelli?",
+            "a": "Una seduta di trapianto di capelli dura da 5 a 8 ore a seconda del numero di follicoli. I capelli trapiantati attraversano una naturale fase di caduta temporanea dal 1º al 3º mese, la vera crescita inizia dal 4º mese e il risultato completo compare entro 10–12 mesi."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Trapianto di barba e baffi",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Gli interventi si eseguono in anestesia generale?",
+            "a": "Dipende dall’intervento e dal suo caso. Una rinoplastica, ad esempio, dura da 2 a 3 ore in anestesia generale, mentre l’otoplastica negli adulti e il trapianto di sopracciglia possono essere eseguiti in anestesia locale. Il medico decide ciò che è più adatto a lei."
+          }
+        ]
+      }
     }
   }
 }

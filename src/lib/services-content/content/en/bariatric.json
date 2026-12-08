@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "How long does a gastric balloon stay in the stomach?",
+            "a": "The balloon is removed after 6 months or a year depending on its type, using a medical endoscope under light sedation and without pain."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Gastric Botox",

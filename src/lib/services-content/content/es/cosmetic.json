@@ -89,7 +89,16 @@
             "Evitar actividades físicas exigentes y la exposición directa al sol durante al menos un mes."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Se pueden combinar varios procedimientos?",
+            "a": "En algunos casos, sí. Por ejemplo, el lifting de cuello suele combinarse con el lifting facial para lograr un resultado joven y completo. Su médico lo decide tras evaluar su caso."
+          }
+        ]
+      }
     },
     "brow-lift": {
       "title": "Elevación de cejas",
@@ -200,7 +209,16 @@
             "Evitar por completo el uso de gafas graduadas o de sol durante un mínimo de dos meses para no ejercer presión sobre los huesos de la nariz."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Las operaciones se hacen con anestesia general?",
+            "a": "Depende del procedimiento y de su caso. Una rinoplastia, por ejemplo, dura de 2 a 3 horas con anestesia general, mientras que la cirugía de orejas en adultos y el trasplante de cejas pueden hacerse con anestesia local. Su médico decide qué le conviene más."
+          }
+        ]
+      }
     },
     "otoplasty": {
       "title": "Otoplastia",
@@ -251,7 +269,16 @@
             "El período de convalecencia es muy rápido: se puede regresar al trabajo o a los estudios en pocos días."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Las operaciones se hacen con anestesia general?",
+            "a": "Depende del procedimiento y de su caso. Una rinoplastia, por ejemplo, dura de 2 a 3 horas con anestesia general, mientras que la cirugía de orejas en adultos y el trasplante de cejas pueden hacerse con anestesia local. Su médico decide qué le conviene más."
+          }
+        ]
+      }
     },
     "lip-aesthetics": {
       "title": "Estética Labial",
@@ -347,7 +374,16 @@
             "Evitar dobrar el cuello bruscamente hacia abajo (como usar el teléfono durante largos períodos) durante las primeras dos semanas postoperatorias."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Se pueden combinar varios procedimientos?",
+            "a": "En algunos casos, sí. Por ejemplo, el lifting de cuello suele combinarse con el lifting facial para lograr un resultado joven y completo. Su médico lo decide tras evaluar su caso."
+          }
+        ]
+      }
     },
     "blepharoplasty": {
       "title": "Blefaroplastia",

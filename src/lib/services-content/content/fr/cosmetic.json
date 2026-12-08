@@ -89,7 +89,16 @@
             "Éviter les activités physiques intenses et l'exposition directe au soleil pendant au moins un mois."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Peut-on combiner plusieurs interventions ?",
+            "a": "Dans certains cas, oui. Un lifting du cou, par exemple, est souvent associé à un lifting du visage pour un résultat jeune et harmonieux. Votre médecin en décide après avoir évalué votre cas."
+          }
+        ]
+      }
     },
     "brow-lift": {
       "title": "Lifting des sourcils",
@@ -200,7 +209,16 @@
             "Interdiction totale de porter des lunettes de vue ou de soleil pendant au moins deux mois pour éviter de mettre de la pression sur les os du nez."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Les opérations se font-elles sous anesthésie générale ?",
+            "a": "Cela dépend de l’intervention et de votre cas. Une rhinoplastie, par exemple, dure de 2 à 3 heures sous anesthésie générale, tandis que la chirurgie des oreilles chez l’adulte et la greffe de sourcils peuvent se faire sous anesthésie locale. Votre médecin choisit ce qui vous convient le mieux."
+          }
+        ]
+      }
     },
     "otoplasty": {
       "title": "Otoplastie",
@@ -251,7 +269,16 @@
             "La convalescence est très rapide, permettant de reprendre le travail ou les études en quelques jours seulement."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Les opérations se font-elles sous anesthésie générale ?",
+            "a": "Cela dépend de l’intervention et de votre cas. Une rhinoplastie, par exemple, dure de 2 à 3 heures sous anesthésie générale, tandis que la chirurgie des oreilles chez l’adulte et la greffe de sourcils peuvent se faire sous anesthésie locale. Votre médecin choisit ce qui vous convient le mieux."
+          }
+        ]
+      }
     },
     "lip-aesthetics": {
       "title": "Esthétique des lèvres",
@@ -347,7 +374,16 @@
             "Éviter de pencher fortement la tête vers le bas (comme lors de l'utilisation prolongée du téléphone) pendant les deux premières semaines post-opératoires."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Peut-on combiner plusieurs interventions ?",
+            "a": "Dans certains cas, oui. Un lifting du cou, par exemple, est souvent associé à un lifting du visage pour un résultat jeune et harmonieux. Votre médecin en décide après avoir évalué votre cas."
+          }
+        ]
+      }
     },
     "blepharoplasty": {
       "title": "Lifting et esthétique des paupières",

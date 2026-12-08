@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Wie lange bleibt ein Magenballon im Magen?",
+            "a": "Der Ballon wird je nach Typ nach 6 Monaten oder einem Jahr mit einem medizinischen Endoskop unter leichter Sedierung und schmerzfrei entfernt."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Magen-Botox",

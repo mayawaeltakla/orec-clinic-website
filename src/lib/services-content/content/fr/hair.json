@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Quand voit-on les résultats d’une greffe de cheveux ?",
+            "a": "Une séance de greffe de cheveux dure de 5 à 8 heures selon le nombre de follicules. Les cheveux greffés traversent une phase naturelle de chute temporaire du 1er au 3e mois, la vraie repousse commence à partir du 4e mois et le résultat complet apparaît en 10 à 12 mois."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Greffe de barbe et de moustache",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Les opérations se font-elles sous anesthésie générale ?",
+            "a": "Cela dépend de l’intervention et de votre cas. Une rhinoplastie, par exemple, dure de 2 à 3 heures sous anesthésie générale, tandis que la chirurgie des oreilles chez l’adulte et la greffe de sourcils peuvent se faire sous anesthésie locale. Votre médecin choisit ce qui vous convient le mieux."
+          }
+        ]
+      }
     }
   }
 }

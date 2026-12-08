@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "When do hair transplant results appear?",
+            "a": "A scalp hair transplant session takes 5 to 8 hours depending on the number of follicles. Transplanted hair goes through a natural temporary shedding phase from month 1 to month 3, real growth starts from month 4, and the full result appears within 10 to 12 months."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Beard & Mustache Transplantation",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "Are operations performed under general anaesthesia?",
+            "a": "It depends on the procedure and your case. A rhinoplasty, for example, takes 2 to 3 hours under general anaesthesia, while ear surgery for adults and eyebrow transplantation can be done under local anaesthesia. Your doctor decides what suits you best."
+          }
+        ]
+      }
     }
   }
 }

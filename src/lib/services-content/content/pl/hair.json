@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Kiedy widać efekty przeszczepu włosów?",
+            "a": "Zabieg przeszczepu włosów na głowie trwa od 5 do 8 godzin, w zależności od liczby mieszków. Przeszczepione włosy przechodzą naturalną fazę przejściowego wypadania od 1. do 3. miesiąca, właściwy wzrost zaczyna się od 4. miesiąca, a pełny efekt widać w ciągu 10–12 miesięcy."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Przeszczep brody i wąsów",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy operacje wykonuje się w znieczuleniu ogólnym?",
+            "a": "Zależy to od zabiegu i Twojego przypadku. Rynoplastyka trwa na przykład od 2 do 3 godzin w znieczuleniu ogólnym, natomiast korekcję uszu u dorosłych i przeszczep brwi można wykonać w znieczuleniu miejscowym. Lekarz zdecyduje, co będzie dla Ciebie najlepsze."
+          }
+        ]
+      }
     }
   }
 }
