@@ -115,7 +115,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
     icon: '⚖️',
     image: '/services/obesity.jpg',
     services: [
-      { slug: 'gastric-sleeve', en: 'Gastric Sleeve / Sleeve Gastrectomy', icon: '🩺', image: '/services/bariatric/gastric-sleeve.jpg' },
+      { slug: 'gastric-sleeve', en: 'Gastric Sleeve / Sleeve Gastrectomy', icon: '🩺', image: '/services/bariatric/gastric-sleeve.jpg', gallery: ['/services/bariatric/gastric-sleeve-1.jpg', '/services/bariatric/gastric-sleeve-2.jpg'] },
       { slug: 'gastric-bypass', en: 'Gastric Bypass Surgery', icon: '🔁', image: '/services/bariatric/gastric-bypass.jpg', gallery: ['/services/bariatric/gastric-bypass-1.jpg', '/services/bariatric/gastric-bypass-2.jpg'] },
       { slug: 'gastric-balloon', en: 'Gastric Balloon', icon: '🎈', image: '/services/bariatric/gastric-balloon.jpg', gallery: ['/services/bariatric/gastric-balloon-1.jpg', '/services/bariatric/gastric-balloon-2.jpg'] },
       { slug: 'gastric-botox', en: 'Gastric Botox Injection', icon: '💉', image: '/services/bariatric/gastric-botox.jpg', gallery: ['/services/bariatric/gastric-botox-1.jpg', '/services/bariatric/gastric-botox-2.jpg'] },
