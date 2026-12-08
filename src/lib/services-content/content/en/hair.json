@@ -202,5 +202,56 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "scalp-hair-transplant": "The ultimate, permanent solution for hair loss and genetic baldness using FUE, DHI and Sapphire techniques — lifelong results that fully show within 10 to 12 months.",
+      "beard-transplant": "Fills gaps in the chin and moustache or creates a beard where none grows, using DHI and Sapphire — no visible holes or scars, with a natural, continuous and dense look.",
+      "eyebrow-transplant": "A permanent solution for full, balanced eyebrows with Micro-DHI, replacing temporary tattooing and microblading."
+    },
+    "guideRows": [
+      {
+        "need": "You suffer from hair loss, genetic baldness or thinning on the scalp",
+        "slug": "scalp-hair-transplant"
+      },
+      {
+        "need": "Your beard is absent or has uneven gaps",
+        "slug": "beard-transplant"
+      },
+      {
+        "need": "Your eyebrows are thin or patchy from over-plucking or old scars",
+        "slug": "eyebrow-transplant"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "How long does a transplant session take?",
+        "a": "A scalp hair transplant takes 5 to 8 hours depending on the number of follicles, a beard transplant 3 to 5 hours, and an eyebrow transplant 2 to 3 hours."
+      },
+      {
+        "q": "Is the procedure painful?",
+        "a": "It is done under painless local anaesthesia. For scalp transplants we use pressure (needle-free) anaesthesia devices for patients with a needle phobia."
+      },
+      {
+        "q": "Does the transplanted hair fall out again?",
+        "a": "Follicles from the donor area are resistant to the DHT hormone that causes baldness, so transplanted hair lasts for life. Temporary shedding (shock loss) between month 1 and month 3 is a normal phase and a sign that a new growth cycle is starting."
+      },
+      {
+        "q": "When does the final result appear?",
+        "a": "For the scalp, real dense growth starts from month 4 and the full result appears within 10 to 12 months. For the beard, full-density growth returns from month 5 and it can be shaved normally after 6 months."
+      },
+      {
+        "q": "How long is the recovery?",
+        "a": "On the scalp, the small crusts around the follicles fall off within 10 to 14 days with a medical wash at the clinic. For the beard, the small red dots disappear within 5 to 7 days, and for eyebrows the slight swelling around the eye goes down within 3 to 4 days."
+      },
+      {
+        "q": "What is the difference between FUE, DHI and Sapphire?",
+        "a": "FUE extracts follicles one by one with micron precision and leaves no linear scars. DHI combines opening the channels and implanting in one step and controls the angle and direction of each hair. Sapphire opens smaller, closer channels with sapphire blades, so skin heals faster and density increases."
+      },
+      {
+        "q": "Is hair transplantation suitable for women?",
+        "a": "Yes. DHI suits women because it does not require shaving the whole head."
+      }
+    ]
   }
 }
