@@ -64,8 +64,8 @@ export const CLINIC = {
   tiktok: 'https://www.tiktok.com/@orec.clinic',
   x: 'https://x.com/orec_clinic',
   linkedin: 'https://www.linkedin.com/company/orec-clinic',
-  /** «Rate us» target: the clinic's Google Maps listing (replace with the direct review link when available) */
-  reviewUrl: 'https://www.google.com/maps/search/?api=1&query=Orec+Clinic+Ba%C4%9Fc%C4%B1lar+%C4%B0stanbul' as string,
+  /** «Rate us» target: opens the clinic's WhatsApp chat directly (client's choice; swap for a Google review link if one is added) */
+  reviewUrl: 'https://wa.me/905552622225' as string,
 } as const
 
 export function whatsappLink(prefill: string): string {
