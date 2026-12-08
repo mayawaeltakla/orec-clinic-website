@@ -118,7 +118,7 @@ export const DEPARTMENTS: DepartmentDef[] = [
       { slug: 'gastric-sleeve', en: 'Gastric Sleeve / Sleeve Gastrectomy', icon: '🩺', image: '/services/bariatric/gastric-sleeve.jpg' },
       { slug: 'gastric-bypass', en: 'Gastric Bypass Surgery', icon: '🔁', image: '/services/bariatric/gastric-bypass.jpg' },
       { slug: 'gastric-balloon', en: 'Gastric Balloon', icon: '🎈', image: '/services/bariatric/gastric-balloon.jpg', gallery: ['/services/bariatric/gastric-balloon-1.jpg', '/services/bariatric/gastric-balloon-2.jpg'] },
-      { slug: 'gastric-botox', en: 'Gastric Botox Injection', icon: '💉', image: '/services/bariatric/gastric-botox.jpg' },
+      { slug: 'gastric-botox', en: 'Gastric Botox Injection', icon: '💉', image: '/services/bariatric/gastric-botox.jpg', gallery: ['/services/bariatric/gastric-botox-1.jpg', '/services/bariatric/gastric-botox-2.jpg'] },
     ],
   },
 ]
