@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Wann zeigen sich die Ergebnisse einer Haartransplantation?",
+            "a": "Eine Haartransplantation am Kopf dauert je nach Anzahl der Follikel 5 bis 8 Stunden. Die verpflanzten Haare durchlaufen vom 1. bis zum 3. Monat eine natürliche Phase des vorübergehenden Haarausfalls, das eigentliche Wachstum beginnt ab dem 4. Monat, und das vollständige Ergebnis zeigt sich innerhalb von 10 bis 12 Monaten."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Bart- und Schnurrbarttransplantation",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Werden die Operationen unter Vollnarkose durchgeführt?",
+            "a": "Das hängt vom Eingriff und von Ihrem Fall ab. Eine Nasenkorrektur dauert beispielsweise 2 bis 3 Stunden unter Vollnarkose, während Ohrenkorrekturen bei Erwachsenen und die Augenbrauentransplantation in lokaler Betäubung möglich sind. Ihr Arzt entscheidet, was für Sie am besten geeignet ist."
+          }
+        ]
+      }
     }
   }
 }

@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Quanto resta il palloncino gastrico nello stomaco?",
+            "a": "Il palloncino viene rimosso dopo 6 mesi o un anno, a seconda del tipo, con un endoscopio medico, in leggera sedazione e senza dolore."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Botox gastrico",

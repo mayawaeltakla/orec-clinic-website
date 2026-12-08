@@ -89,7 +89,16 @@
             "Evitare sforzi fisici intensi e l'esposizione diretta al sole per almeno un mese."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Si possono combinare più interventi?",
+            "a": "In alcuni casi sì. Ad esempio, il lifting del collo viene spesso abbinato al lifting del viso per un risultato giovane e completo. Lo decide il medico dopo aver valutato il suo caso."
+          }
+        ]
+      }
     },
     "brow-lift": {
       "title": "Lifting delle sopracciglia",
@@ -200,7 +209,16 @@
             "Evitare completamente di indossare occhiali da vista o da sole per almeno due mesi per non esercitare pressione sulle ossa nasali."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Gli interventi si eseguono in anestesia generale?",
+            "a": "Dipende dall’intervento e dal suo caso. Una rinoplastica, ad esempio, dura da 2 a 3 ore in anestesia generale, mentre l’otoplastica negli adulti e il trapianto di sopracciglia possono essere eseguiti in anestesia locale. Il medico decide ciò che è più adatto a lei."
+          }
+        ]
+      }
     },
     "otoplasty": {
       "title": "Otoplastia",
@@ -251,7 +269,16 @@
             "Il periodo di recupero è molto rapido, con possibilità di tornare al lavoro o allo studio entro pochi giorni."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Gli interventi si eseguono in anestesia generale?",
+            "a": "Dipende dall’intervento e dal suo caso. Una rinoplastica, ad esempio, dura da 2 a 3 ore in anestesia generale, mentre l’otoplastica negli adulti e il trapianto di sopracciglia possono essere eseguiti in anestesia locale. Il medico decide ciò che è più adatto a lei."
+          }
+        ]
+      }
     },
     "lip-aesthetics": {
       "title": "Estetica delle labbra",
@@ -347,7 +374,16 @@
             "Evitare di piegare il collo bruscamente in basso (come quando si usa il telefono per lungo tempo) durante le prime due settimane dall'intervento."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Si possono combinare più interventi?",
+            "a": "In alcuni casi sì. Ad esempio, il lifting del collo viene spesso abbinato al lifting del viso per un risultato giovane e completo. Lo decide il medico dopo aver valutato il suo caso."
+          }
+        ]
+      }
     },
     "blepharoplasty": {
       "title": "Blefaroplastica",

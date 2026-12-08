@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak długo balon żołądkowy pozostaje w żołądku?",
+            "a": "Balon usuwa się po 6 miesiącach lub po roku, w zależności od jego rodzaju, za pomocą endoskopu medycznego, w lekkiej sedacji i bezboleśnie."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Botoks żołądkowy",

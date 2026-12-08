@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Sık sorulan sorular",
+        "items": [
+          {
+            "q": "Mide balonu midede ne kadar kalır?",
+            "a": "Balon, türüne bağlı olarak 6 ay veya 1 yıl sonra, hafif sedasyon altında ve ağrısız olarak tıbbi endoskopla çıkarılır."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Mide Botoksu",

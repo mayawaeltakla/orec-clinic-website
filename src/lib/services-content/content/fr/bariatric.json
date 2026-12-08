@@ -170,7 +170,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Combien de temps le ballon gastrique reste-t-il dans l’estomac ?",
+            "a": "Le ballon est retiré après 6 mois ou un an selon son type, à l’aide d’un endoscope médical, sous sédation légère et sans douleur."
+          }
+        ]
+      }
     },
     "gastric-botox": {
       "title": "Botox gastrique",

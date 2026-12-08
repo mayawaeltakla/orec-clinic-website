@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cuándo se ven los resultados de un trasplante capilar?",
+            "a": "Una sesión de trasplante capilar del cuero cabelludo dura de 5 a 8 horas según el número de folículos. El cabello trasplantado pasa por una fase natural de caída temporal entre el mes 1 y el mes 3, el crecimiento real comienza a partir del mes 4 y el resultado completo aparece en un plazo de 10 a 12 meses."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Trasplante de barba y bigote",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Las operaciones se hacen con anestesia general?",
+            "a": "Depende del procedimiento y de su caso. Una rinoplastia, por ejemplo, dura de 2 a 3 horas con anestesia general, mientras que la cirugía de orejas en adultos y el trasplante de cejas pueden hacerse con anestesia local. Su médico decide qué le conviene más."
+          }
+        ]
+      }
     }
   }
 }

@@ -81,7 +81,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Sık sorulan sorular",
+        "items": [
+          {
+            "q": "Saç ekiminin sonuçları ne zaman görülür?",
+            "a": "Saçlı deri saç ekimi seansı, greft sayısına bağlı olarak 5 ila 8 saat sürer. Ekilen saçlar 1. aydan 3. aya kadar doğal bir geçici dökülme evresinden geçer, gerçek büyüme 4. aydan itibaren başlar ve tam sonuç 10 ila 12 ay içinde görülür."
+          }
+        ]
+      }
     },
     "beard-transplant": {
       "title": "Sakal ve Bıyık Ekimi",
@@ -200,7 +209,16 @@
             }
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Sık sorulan sorular",
+        "items": [
+          {
+            "q": "Ameliyatlar genel anestezi altında mı yapılır?",
+            "a": "İşleme ve durumunuza göre değişir. Örneğin rinoplasti, genel anestezi altında 2 ila 3 saat sürer; yetişkinlerde kulak estetiği ve kaş ekimi ise lokal anestezi ile yapılabilir. Size en uygun yöntemi doktorunuz belirler."
+          }
+        ]
+      }
     }
   }
 }

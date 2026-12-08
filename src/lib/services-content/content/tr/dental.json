@@ -125,6 +125,10 @@
           {
             "q": "Diyabetli veya tansiyon hastası implant yaptırabilir mi?",
             "a": "Durumu dengeli birçok hasta, hekim değerlendirmesinden sonra yaptırabilir; başlamadan önce sizden rapor veya tetkik isteyebilir."
+          },
+          {
+            "q": "Diş implantında nihai dişe kadar ne kadar süre geçer?",
+            "a": "Kök çene kemiğine yerleştirildikten sonra, kemiğin implantla tamamen kaynaşması için genellikle 3 ila 4 ay beklenir. İmplant yerleştikten sonra nihai diş takılır."
           }
         ]
       }

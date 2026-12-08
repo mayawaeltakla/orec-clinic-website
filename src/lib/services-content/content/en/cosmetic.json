@@ -89,7 +89,16 @@
             "Avoid strenuous physical activities and direct sun exposure for at least one month."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "Can several procedures be combined?",
+            "a": "In some cases, yes. A neck lift, for instance, is often combined with a facelift for a complete, youthful result. Your doctor decides this after assessing your case."
+          }
+        ]
+      }
     },
     "brow-lift": {
       "title": "Brow Lift",
@@ -200,7 +209,16 @@
             "Complete avoidance of wearing prescription or sunglasses for at least two months to prevent pressure on the nasal bones."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "Are operations performed under general anaesthesia?",
+            "a": "It depends on the procedure and your case. A rhinoplasty, for example, takes 2 to 3 hours under general anaesthesia, while ear surgery for adults and eyebrow transplantation can be done under local anaesthesia. Your doctor decides what suits you best."
+          }
+        ]
+      }
     },
     "otoplasty": {
       "title": "Otoplasty",
@@ -251,7 +269,16 @@
             "The recovery period is very quick, with return to work or study possible within a few days."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "Are operations performed under general anaesthesia?",
+            "a": "It depends on the procedure and your case. A rhinoplasty, for example, takes 2 to 3 hours under general anaesthesia, while ear surgery for adults and eyebrow transplantation can be done under local anaesthesia. Your doctor decides what suits you best."
+          }
+        ]
+      }
     },
     "lip-aesthetics": {
       "title": "Lip Aesthetics",
@@ -347,7 +374,16 @@
             "Avoid bending the neck sharply downward (like using the phone for long periods) during the first two weeks after the procedure."
           ]
         }
-      ]
+      ],
+      "faq": {
+        "heading": "Frequently asked questions",
+        "items": [
+          {
+            "q": "Can several procedures be combined?",
+            "a": "In some cases, yes. A neck lift, for instance, is often combined with a facelift for a complete, youthful result. Your doctor decides this after assessing your case."
+          }
+        ]
+      }
     },
     "blepharoplasty": {
       "title": "Blepharoplasty",
