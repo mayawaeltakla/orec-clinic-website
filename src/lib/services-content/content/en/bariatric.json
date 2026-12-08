@@ -210,5 +210,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "The world’s first-choice option for severe obesity after traditional methods have failed, performed by advanced laparoscopy for the fastest recovery and least pain.",
+      "gastric-bypass": "The strongest option for obesity with type 2 diabetes or severe acid reflux, combining a smaller stomach with reduced absorption.",
+      "gastric-balloon": "Weight loss without surgery for 15 to 30 kg of excess weight — a temporary solution that makes no permanent change to your digestive anatomy.",
+      "gastric-botox": "A simple non-surgical procedure that curbs appetite and slows digestion for mild to moderate excess weight."
+    },
+    "guideRows": [
+      {
+        "need": "You have severe obesity and traditional methods have not worked",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "Your obesity comes with type 2 diabetes or severe acid reflux",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "You have 15 to 30 kg of excess weight and fear surgery",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Your excess weight is mild to moderate (BMI between 27 and 35) or constant hunger stops you sticking to a diet",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "How long does each procedure take?",
+        "a": "Sleeve gastrectomy takes 45 to 60 minutes under general anaesthesia. Gastric bypass takes about an hour and a half to two hours by laparoscopy under general anaesthesia. Stomach Botox takes 15 to 20 minutes and you can return to work within an hour. The classic endoscopic balloon takes about 15 minutes under light sedation."
+      },
+      {
+        "q": "Is there an option without surgery?",
+        "a": "Yes. The gastric balloon for 15 to 30 kg of excess weight, and stomach Botox for a BMI between 27 and 35. Your doctor decides what suits you after assessing your case."
+      },
+      {
+        "q": "What is the difference between a sleeve and a bypass?",
+        "a": "In a sleeve, about 75% to 80% of the stomach is removed, including the cells that produce the hunger hormone (ghrelin). A bypass combines a small stomach pouch with skipping part of the intestine to reduce absorption, and suits type 2 diabetes and severe acid reflux in particular."
+      },
+      {
+        "q": "How long does the gastric balloon stay?",
+        "a": "The smart capsule balloon (Elipse) breaks down by itself and passes naturally after 4 months. The classic balloon is removed by endoscopy after 6 months or a year depending on its type, under light sedation and without pain."
+      },
+      {
+        "q": "What is the diet after a sleeve?",
+        "a": "A gradual diet supervised by our dietitian: clear liquids only in weeks 1 and 2, then puréed and ground foods in weeks 3 and 4, then gradually well-chewed solid food from the second month."
+      },
+      {
+        "q": "What are the risks and how do you avoid them?",
+        "a": "For the sleeve, we perform a double dye test in the operating room and hand-suture over the staple line for added safety, and give blood thinners and compression stockings to prevent clots. For the bypass, we teach you to organise your meals and require regular supplements and vitamins for life. For the balloon, we give anti-nausea, anti-acid and anti-spasm medication to get through the first three days."
+      },
+      {
+        "q": "When does stomach Botox start working and how long does it last?",
+        "a": "It starts to affect appetite gradually within 3 to 4 days of the injection and lasts 5 to 6 months before breaking down naturally — a good window to build a healthy lifestyle."
+      }
+    ]
   }
 }

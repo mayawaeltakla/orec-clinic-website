@@ -210,5 +210,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "Weltweit die erste Wahl bei starkem Übergewicht, wenn herkömmliche Methoden gescheitert sind – per fortschrittlicher Laparoskopie für schnellste Erholung und geringste Schmerzen.",
+      "gastric-bypass": "Die stärkste Option bei Adipositas mit Typ-2-Diabetes oder schwerem Reflux: kleinerer Magen und verringerte Aufnahme in Kombination.",
+      "gastric-balloon": "Abnehmen ohne Operation bei 15 bis 30 kg Übergewicht – eine vorübergehende Lösung ohne dauerhafte Veränderung der Verdauungsanatomie.",
+      "gastric-botox": "Ein einfacher, nicht-operativer Eingriff, der den Appetit dämpft und die Verdauung verlangsamt, bei leichtem bis mäßigem Übergewicht."
+    },
+    "guideRows": [
+      {
+        "need": "Sie haben starkes Übergewicht und herkömmliche Methoden haben nicht geholfen",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "Ihre Adipositas geht mit Typ-2-Diabetes oder schwerem Reflux einher",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "Sie haben 15 bis 30 kg Übergewicht und scheuen eine Operation",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Ihr Übergewicht ist leicht bis mäßig (BMI zwischen 27 und 35) oder ständiger Hunger hindert Sie an einer Diät",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Wie lange dauert jeder Eingriff?",
+        "a": "Die Schlauchmagen-Operation dauert 45 bis 60 Minuten unter Vollnarkose. Der Magenbypass dauert etwa anderthalb bis zwei Stunden laparoskopisch unter Vollnarkose. Magen-Botox dauert 15 bis 20 Minuten, danach können Sie innerhalb einer Stunde zur Arbeit zurückkehren. Der klassische Magenballon per Endoskopie dauert etwa 15 Minuten unter leichter Sedierung."
+      },
+      {
+        "q": "Gibt es eine Option ohne Operation?",
+        "a": "Ja. Den Magenballon bei 15 bis 30 kg Übergewicht und Magen-Botox bei einem BMI zwischen 27 und 35. Welche Option für Sie passt, entscheidet Ihr Arzt nach der Beurteilung Ihres Falls."
+      },
+      {
+        "q": "Was ist der Unterschied zwischen Schlauchmagen und Bypass?",
+        "a": "Beim Schlauchmagen werden etwa 75 % bis 80 % des Magens entfernt, einschließlich der Zellen, die das Hungerhormon (Ghrelin) bilden. Der Bypass kombiniert einen kleinen Magenpouch mit dem Umgehen eines Darmabschnitts, um die Aufnahme zu verringern, und eignet sich besonders bei Typ-2-Diabetes und schwerem Reflux."
+      },
+      {
+        "q": "Wie lange bleibt der Magenballon?",
+        "a": "Der Smart-Kapsel-Ballon (Elipse) löst sich von selbst auf und wird nach 4 Monaten auf natürlichem Weg ausgeschieden. Der klassische Ballon wird je nach Typ nach 6 Monaten oder einem Jahr per Endoskopie unter leichter Sedierung und schmerzfrei entfernt."
+      },
+      {
+        "q": "Wie ernähre ich mich nach dem Schlauchmagen?",
+        "a": "Stufenweise unter Aufsicht unserer Ernährungsberaterin: in Woche 1 und 2 nur klare Flüssigkeiten, in Woche 3 und 4 pürierte und passierte Speisen, ab dem zweiten Monat schrittweise gut gekaute feste Nahrung."
+      },
+      {
+        "q": "Welche Risiken gibt es und wie vermeiden Sie sie?",
+        "a": "Beim Schlauchmagen führen wir im OP einen doppelten Farbstofftest durch und übernähen die Klammernaht zusätzlich von Hand; zur Thromboseprophylaxe geben wir Blutverdünner und Kompressionsstrümpfe. Beim Bypass bringen wir Ihnen bei, Ihre Mahlzeiten einzuteilen, und verlangen lebenslang regelmäßig Nahrungsergänzung und Vitamine. Beim Ballon geben wir Mittel gegen Übelkeit, Säure und Krämpfe, damit Sie die ersten drei Tage gut überstehen."
+      },
+      {
+        "q": "Wann wirkt Magen-Botox und wie lange hält es an?",
+        "a": "Es wirkt ab 3 bis 4 Tagen nach der Injektion allmählich auf den Appetit und hält 5 bis 6 Monate an, bevor es sich natürlich abbaut – ein guter Zeitraum, um einen gesunden Lebensstil aufzubauen."
+      }
+    ]
   }
 }

@@ -210,5 +210,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "La prima scelta nel mondo per l’obesità grave quando i metodi tradizionali hanno fallito, con laparoscopia avanzata per il recupero più rapido e meno dolore.",
+      "gastric-bypass": "L’opzione più efficace per l’obesità associata a diabete di tipo 2 o reflusso acido grave, che unisce uno stomaco più piccolo a un assorbimento ridotto.",
+      "gastric-balloon": "Perdita di peso senza chirurgia per un eccesso di 15-30 kg: una soluzione temporanea che non modifica in modo permanente l’anatomia digestiva.",
+      "gastric-botox": "Procedura semplice non chirurgica che riduce l’appetito e rallenta la digestione in caso di sovrappeso lieve o moderato."
+    },
+    "guideRows": [
+      {
+        "need": "Hai un’obesità grave e i metodi tradizionali non hanno funzionato",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "La tua obesità è associata a diabete di tipo 2 o reflusso acido grave",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "Hai 15-30 kg di peso in eccesso e temi la chirurgia",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Il tuo sovrappeso è lieve o moderato (BMI tra 27 e 35) oppure la fame costante ti impedisce di seguire una dieta",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Quanto dura ogni intervento?",
+        "a": "La sleeve gastrectomy dura 45-60 minuti in anestesia generale. Il bypass gastrico dura circa un’ora e mezza-due ore in laparoscopia in anestesia generale. Il Botox gastrico dura 15-20 minuti e puoi tornare al lavoro entro un’ora. Il palloncino classico per via endoscopica dura circa 15 minuti con sedazione leggera."
+      },
+      {
+        "q": "Esiste un’opzione senza chirurgia?",
+        "a": "Sì. Il palloncino gastrico per un eccesso di 15-30 kg e il Botox gastrico per un BMI tra 27 e 35. Il medico decide cosa è più adatto a te dopo aver valutato il tuo caso."
+      },
+      {
+        "q": "Che differenza c’è tra sleeve e bypass?",
+        "a": "Nella sleeve viene asportato circa il 75%-80% dello stomaco, comprese le cellule che producono l’ormone della fame (grelina). Il bypass unisce una piccola tasca gastrica all’esclusione di un tratto di intestino per ridurre l’assorbimento ed è particolarmente indicato nel diabete di tipo 2 e nel reflusso acido grave."
+      },
+      {
+        "q": "Quanto resta il palloncino gastrico?",
+        "a": "Il palloncino a capsula intelligente (Elipse) si degrada da solo e viene eliminato naturalmente dopo 4 mesi. Il palloncino classico viene rimosso per via endoscopica dopo 6 mesi o un anno a seconda del tipo, con sedazione leggera e senza dolore."
+      },
+      {
+        "q": "Che dieta si segue dopo la sleeve?",
+        "a": "Una dieta graduale supervisionata dal nostro dietista: solo liquidi chiari nelle settimane 1 e 2, poi cibi frullati e tritati nelle settimane 3 e 4, quindi cibi solidi ben masticati in modo graduale dal secondo mese."
+      },
+      {
+        "q": "Quali sono i rischi e come li evitate?",
+        "a": "Per la sleeve eseguiamo un doppio test con colorante in sala operatoria e suturiamo a mano la linea di graffe per maggiore sicurezza, e somministriamo anticoagulanti e calze compressive per prevenire i coaguli. Per il bypass insegniamo a organizzare i pasti e richiediamo integratori e vitamine periodici a vita. Per il palloncino somministriamo farmaci contro nausea, acidità e spasmi per superare i primi tre giorni."
+      },
+      {
+        "q": "Quando inizia a fare effetto il Botox gastrico e quanto dura?",
+        "a": "Inizia ad agire gradualmente sull’appetito dopo 3-4 giorni dall’iniezione e dura da 5 a 6 mesi prima di degradarsi naturalmente, un periodo adatto ad adottare uno stile di vita sano."
+      }
+    ]
   }
 }

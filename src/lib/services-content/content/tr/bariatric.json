@@ -210,5 +210,61 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "gastric-sleeve": "Geleneksel yöntemler başarısız olduğunda ciddi obezite için dünya çapında ilk tercih; gelişmiş laparoskopi ile en hızlı iyileşme ve en az ağrı.",
+      "gastric-bypass": "Tip 2 diyabet veya ciddi reflü eşlik eden obezite için en güçlü seçenek; daha küçük bir mideyi azaltılmış emilimle birleştirir.",
+      "gastric-balloon": "15 ila 30 kg fazla kilo için ameliyatsız zayıflama; sindirim sisteminin anatomisini kalıcı olarak değiştirmeyen geçici bir çözüm.",
+      "gastric-botox": "Hafif veya orta düzeyde fazla kilo için iştahı baskılayan ve sindirimi yavaşlatan basit, cerrahi olmayan işlem."
+    },
+    "guideRows": [
+      {
+        "need": "Ciddi obeziteniz var ve geleneksel yöntemler işe yaramadı",
+        "slug": "gastric-sleeve"
+      },
+      {
+        "need": "Obeziteniz tip 2 diyabet veya ciddi reflü ile birlikte",
+        "slug": "gastric-bypass"
+      },
+      {
+        "need": "15 ila 30 kg fazla kilonuz var ve ameliyattan korkuyorsunuz",
+        "slug": "gastric-balloon"
+      },
+      {
+        "need": "Fazla kilonuz hafif veya orta düzeyde (VKİ 27 ile 35 arası) ya da sürekli açlık diyet yapmanızı engelliyor",
+        "slug": "gastric-botox"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Her işlem ne kadar sürer?",
+        "a": "Tüp mide ameliyatı genel anestezi altında 45 ila 60 dakika sürer. Mide bypass laparoskopi ile genel anestezi altında yaklaşık bir buçuk ila iki saat sürer. Mide botoksu 15 ila 20 dakika sürer ve bir saat içinde işinize dönebilirsiniz. Endoskopik klasik balon hafif sedasyon altında yaklaşık 15 dakika sürer."
+      },
+      {
+        "q": "Ameliyatsız bir seçenek var mı?",
+        "a": "Evet. 15 ila 30 kg fazla kilo için mide balonu, VKİ 27 ile 35 arasında olanlar için mide botoksu. Doktorunuz durumunuzu değerlendirdikten sonra size uygun olanı belirler."
+      },
+      {
+        "q": "Tüp mide ile bypass arasındaki fark nedir?",
+        "a": "Tüp midede midenin yaklaşık %75 ila %80’i, açlık hormonunu (ghrelin) üreten hücreler dahil, çıkarılır. Bypass ise küçük bir mide cebini, emilimi azaltmak için bağırsağın bir kısmının atlanmasıyla birleştirir ve özellikle tip 2 diyabet ile ciddi reflüye uygundur."
+      },
+      {
+        "q": "Mide balonu ne kadar kalır?",
+        "a": "Akıllı kapsül balon (Elipse) kendiliğinden parçalanır ve 4 ay sonra doğal yoldan atılır. Klasik balon, türüne bağlı olarak 6 ay veya 1 yıl sonra hafif sedasyon altında ve ağrısız olarak endoskopla çıkarılır."
+      },
+      {
+        "q": "Tüp mide sonrası beslenme nasıl olur?",
+        "a": "Diyetisyenimizin gözetiminde kademeli bir düzen: 1. ve 2. haftalarda yalnızca berrak sıvılar, 3. ve 4. haftalarda püre ve ezilmiş gıdalar, ardından ikinci aydan itibaren iyi çiğnenmiş katı gıdalara kademeli geçiş."
+      },
+      {
+        "q": "Riskler nelerdir ve nasıl önlüyorsunuz?",
+        "a": "Tüp midede ameliyathanede çift boya testi yapar, ek güvenlik için zımba hattının üzerini elle dikeriz; pıhtıyı önlemek için kan sulandırıcı ve basınç çorapları veririz. Bypassta öğünlerinizi düzenlemeyi öğretir, ömür boyu düzenli takviye ve vitamin kullanımı şart koşarız. Balonda ilk üç günü rahat geçirmeniz için bulantı, asit ve spazm önleyici ilaçlar veririz."
+      },
+      {
+        "q": "Mide botoksu ne zaman etki eder ve ne kadar sürer?",
+        "a": "Enjeksiyondan 3 ila 4 gün sonra iştah üzerinde kademeli olarak etki etmeye başlar ve doğal olarak parçalanmadan önce 5 ila 6 ay sürer; bu, sağlıklı bir yaşam tarzı kazanmak için uygun bir süredir."
+      }
+    ]
   }
 }
