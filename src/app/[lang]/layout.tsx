@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 }
 
 // Every language has its own URL — pre-rendered at build time
-export const dynamicParams = false
+export const dynamicParams = true
 export function generateStaticParams() {
   return LANGUAGES.map((l) => ({ lang: localeSlug(l.code) }))
 }
