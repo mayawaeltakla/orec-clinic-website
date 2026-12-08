@@ -5,7 +5,7 @@ import { getLanguageBySlug } from '@/lib/i18n'
 import { buildMetadata, SITE_URL } from '@/lib/seo'
 import { getPublished, localizePost } from '@/lib/blog-db'
 
-export const revalidate = 60
+export const dynamic = 'force-dynamic'
 export const dynamicParams = true
 
 export async function generateStaticParams() {
