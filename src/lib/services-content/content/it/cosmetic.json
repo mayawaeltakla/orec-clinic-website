@@ -947,5 +947,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "La soluzione definitiva per i segni dell’invecchiamento e il rilassamento profondo, con incisioni nascoste attorno all’orecchio e opzioni non chirurgiche.",
+      "brow-lift": "Riporta le sopracciglia nella loro posizione naturale per valorizzare lo sguardo e ringiovanire la metà superiore del viso.",
+      "rhinoplasty": "Rimodella il naso in armonia con i tuoi lineamenti e corregge problemi funzionali come la deviazione del setto e la difficoltà respiratoria.",
+      "otoplasty": "Rimodella la cartilagine e avvicina le orecchie alla testa per un aspetto più armonioso.",
+      "lip-aesthetics": "Opzioni chirurgiche e non chirurgiche per labbra piene, dai contorni definiti e dall’aspetto naturale.",
+      "neck-lift": "Elimina la pelle in eccesso, tonifica i muscoli rilassati e ridefinisce la linea della mandibola per un profilo netto e attraente.",
+      "blepharoplasty": "Soluzione estetica e funzionale che elimina pelle in eccesso e sacche di grasso e restituisce all’occhio la sua apertura naturale.",
+      "forehead-contouring": "Riduce l’altezza eccessiva della fronte o leviga l’osso prominente per un migliore equilibrio visivo del viso.",
+      "genioplasty": "Riequilibra la zona della mandibola con protesi, riposizionamento osseo o filler non chirurgico.",
+      "cheek-enhancement": "Scolpisce le guance ed elimina il grasso in eccesso, oppure ripristina il volume perso con grasso autologo o filler.",
+      "body-contouring": "Elimina il grasso localizzato ostinato ed evidenzia le curve del corpo con le più recenti tecniche di liposuzione e scultura.",
+      "breast-surgery": "Aumento, sollevamento o riduzione del seno con le soluzioni chirurgiche più sicure e avanzate.",
+      "gynecomastia": "Soluzione rapida e definitiva per ghiandole e grasso accumulati nel petto maschile, per un aspetto tonico e virile.",
+      "tummy-tuck": "Ricuce i muscoli separati ed elimina la pelle cadente per un addome piatto e un punto vita armonioso.",
+      "arm-lift": "Elimina la pelle flaccida e il grasso cadente per braccia toniche in armonia con il resto della figura.",
+      "thigh-lift": "Soluzione per il rilassamento delle cosce interne ed esterne e per gli sfregamenti costanti e i problemi di movimento che ne derivano.",
+      "bbl": "Rimodella e solleva i glutei con grasso autologo (BBL) o protesi in silicone.",
+      "vaginal-rejuvenation": "Soluzioni estetiche e funzionali per i cambiamenti dell’area intima dopo il parto o con l’età.",
+      "vaginal-fat-filler": "Ripristina l’aspetto pieno e giovane dell’area con grasso autologo o filler medicale.",
+      "vaginoplasty": "Ricostruisce il supporto muscolare interno con restringimento chirurgico o, nei casi più lievi, con il laser.",
+      "penile-aesthetics": "Soluzioni estetiche e chirurgiche per aumentare la circonferenza del pene, sotto la supervisione di specialisti in urologia e genitali.",
+      "penile-lengthening": "Soluzioni ponderate per aumentare la lunghezza apparente rilasciando il legamento sospensore o rimuovendo il grasso pubico."
+    },
+    "guideRows": [
+      {
+        "need": "Pelle rilassata su guance e mandibola, o rughe profonde attorno a bocca e naso",
+        "slug": "facelift"
+      },
+      {
+        "need": "Le sopracciglia sono basse sulle palpebre o hai rughe profonde sulla fronte e rughe d’espressione",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "Gobba sul dorso del naso, punta grossa, naso non armonico col viso o difficoltà respiratoria",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Orecchie a sventola, le tue o quelle di tuo figlio (dai 5-6 anni)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "Labbra sottili o asimmetriche, o grande distanza tra naso e bocca",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "Doppio mento o pelle e muscoli del collo rilassati",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Palpebre cadenti o sacche di grasso sotto gli occhi che non spariscono con il riposo né con le creme",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "Fronte ampia, attaccatura dei capelli arretrata o ossa frontali prominenti",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "Mento piccolo e sfuggente, oppure troppo lungo e prominente",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "Viso rotondo con guance piene che vuoi scolpire, o zigomi cadenti o incavati",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Grasso localizzato ostinato su addome, fianchi o schiena che non risponde allo sport",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Seno piccolo, cadente, grande o asimmetrico",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "Petto prominente o rilassato negli uomini che non scompare con lo sport",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "Addome rilassato dopo gravidanza e parti o dopo un forte dimagrimento",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Forte rilassamento delle braccia o grasso che non risponde all’esercizio",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Forte rilassamento della pelle delle cosce o sfregamento doloroso camminando",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Glutei piatti, arretrati o asimmetrici",
+        "slug": "bbl"
+      },
+      {
+        "need": "Cambiamenti nell’area intima dopo il parto o con l’età",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "Le labbra esterne hanno perso volume e appaiono avvizzite o raggrinzite",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Rilassamento dopo ripetuti parti naturali",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Preoccupazione per dimensioni o forma del pene e desiderio di aumentarne la circonferenza",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "Pene corto, reale o apparente",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Gli interventi si eseguono in anestesia generale?",
+        "a": "Dipende dall’intervento e dal tuo caso. Il lifting del viso (da 2 a 4 ore) e la rinoplastica (da 2 a 3 ore) si eseguono in anestesia generale. La chirurgia delle orecchie negli adulti e gli interventi sulle guance in anestesia locale, nei bambini piccoli in anestesia generale. La chirurgia delle palpebre usa anestesia locale o generale. Il medico decide cosa è più adatto a te."
+      },
+      {
+        "q": "Resteranno cicatrici visibili?",
+        "a": "Posizioniamo le incisioni in punti nascosti: attorno all’orecchio e all’attaccatura dei capelli nel lifting, dentro le narici nella rinoplastica chiusa, dietro l’orecchio nell’otoplastica, dentro la bocca per mento e guance, nella piega naturale della palpebra superiore, sulla linea del bikini nell’addominoplastica e attorno al capezzolo o nel solco sottomammario."
+      },
+      {
+        "q": "Quanto dura la convalescenza?",
+        "a": "Varia a seconda dell’intervento. Ad esempio: stecca nasale da 5 a 7 giorni, ritorno al lavoro in pochi giorni dopo la chirurgia delle orecchie e da 3 a 5 giorni dopo il trattamento della ginecomastia. Dopo il modellamento corporeo serve una guaina medica per 4-6 settimane, e dopo l’addominoplastica niente sollevamento di pesi per due mesi. Dopo un lifting evita sforzi intensi e sole per un mese."
+      },
+      {
+        "q": "Come posso vedere il mio nuovo naso prima dell’intervento?",
+        "a": "Prima della rinoplastica eseguiamo fotografie e una simulazione 3D per mostrarti il risultato previsto e discuterne con te."
+      },
+      {
+        "q": "Esistono alternative senza chirurgia?",
+        "a": "Per alcuni servizi sì: fili tensori, HIFU e grasso autologo per il lifting del viso; Botox o fili per sollevare il sopracciglio; filler per labbra e mento; fili tensori o Botox per il collo; e laser per il restringimento vaginale nei casi lievi. Il medico decide ciò che è adatto al tuo caso."
+      },
+      {
+        "q": "Addominoplastica, lifting delle braccia e delle cosce sono adatti dopo un forte dimagrimento?",
+        "a": "Sì. Questi interventi servono a trattare la pelle rilassata dopo la gravidanza o un forte dimagrimento, anche dopo la sleeve gastrectomy."
+      },
+      {
+        "q": "Si possono combinare più interventi?",
+        "a": "In alcuni casi sì. Ad esempio, il lifting del collo viene spesso abbinato al lifting del viso per un risultato giovanile completo. Il medico lo decide dopo aver valutato il tuo caso."
+      },
+      {
+        "q": "Gli interventi sull’area intima sono riservati?",
+        "a": "Sì. Aspettative e risultati vengono discussi con la massima privacy e riservatezza con i medici specialisti e, prima dell’appuntamento, non devi avere alcuna infezione urinaria o genitale in atto."
+      }
+    ]
   }
 }

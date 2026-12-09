@@ -947,5 +947,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "La solution définitive aux signes de l’âge et au relâchement profond, avec des incisions cachées autour de l’oreille et des options non chirurgicales.",
+      "brow-lift": "Replace les sourcils à leur position naturelle pour mettre les yeux en valeur et rajeunir la moitié supérieure du visage.",
+      "rhinoplasty": "Remodèle le nez pour l’harmoniser avec vos traits et corrige les problèmes fonctionnels comme la déviation de la cloison et la gêne respiratoire.",
+      "otoplasty": "Remodèle le cartilage et rapproche les oreilles de la tête pour un aspect plus harmonieux.",
+      "lip-aesthetics": "Options chirurgicales et non chirurgicales pour des lèvres pleines, aux contours nets et d’aspect naturel.",
+      "neck-lift": "Retire l’excès de peau, retend les muscles relâchés et redéfinit l’ovale du visage pour un profil net et séduisant.",
+      "blepharoplasty": "Solution esthétique et fonctionnelle qui retire l’excès de peau et les poches de graisse et redonne à l’œil son ouverture naturelle.",
+      "forehead-contouring": "Réduit la hauteur excessive du front ou lisse l’os saillant pour un meilleur équilibre visuel du visage.",
+      "genioplasty": "Rééquilibre la zone de la mâchoire inférieure par implants, repositionnement osseux ou comblement non chirurgical.",
+      "cheek-enhancement": "Sculpte les joues et retire l’excès de graisse, ou restaure le volume perdu avec votre propre graisse ou un comblement.",
+      "body-contouring": "Élimine la graisse localisée rebelle et souligne les courbes du corps grâce aux techniques de liposuccion et de sculptage les plus récentes.",
+      "breast-surgery": "Augmentation, lifting ou réduction mammaire avec les solutions chirurgicales les plus sûres et les plus avancées.",
+      "gynecomastia": "Solution rapide et définitive pour les glandes et la graisse accumulées dans le torse masculin, pour un aspect ferme et viril.",
+      "tummy-tuck": "Recoud les muscles séparés et retire la peau qui pend pour un ventre plat et une taille harmonieuse.",
+      "arm-lift": "Retire la peau relâchée et la graisse qui pend pour des bras tonifiés en harmonie avec le reste de la silhouette.",
+      "thigh-lift": "Solution au relâchement des cuisses internes et externes et aux frottements constants et gênes de mouvement qu’il provoque.",
+      "bbl": "Remodèle et rehausse les fessiers avec votre propre graisse (BBL) ou des implants en silicone.",
+      "vaginal-rejuvenation": "Solutions esthétiques et fonctionnelles aux changements de la zone intime après l’accouchement ou avec l’âge.",
+      "vaginal-fat-filler": "Redonne à la zone son aspect plein et jeune avec votre propre graisse ou un produit de comblement médical.",
+      "vaginoplasty": "Reconstruit le soutien musculaire interne par resserrement chirurgical, ou au laser pour les cas plus légers.",
+      "penile-aesthetics": "Solutions esthétiques et chirurgicales pour augmenter le diamètre du pénis, sous la supervision de spécialistes en urologie et en organes génitaux.",
+      "penile-lengthening": "Solutions étudiées pour augmenter la longueur apparente par section du ligament suspenseur ou retrait de la graisse pubienne."
+    },
+    "guideRows": [
+      {
+        "need": "Peau relâchée sur les joues et la mâchoire, ou rides profondes autour de la bouche et du nez",
+        "slug": "facelift"
+      },
+      {
+        "need": "Vos sourcils tombent sur les paupières ou vous avez des rides profondes du front et des rides du lion",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "Bosse sur l’arête du nez, bout du nez large, nez qui n’harmonise pas avec votre visage ou gêne respiratoire",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Oreilles décollées, les vôtres ou celles de votre enfant (dès 5-6 ans)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "Lèvres fines ou asymétriques, ou grande distance entre le nez et la bouche",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "Double menton ou relâchement de la peau et des muscles du cou",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Paupières tombantes ou poches de graisse sous les yeux qui ne disparaissent ni avec le repos ni avec les crèmes",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "Front large, ligne de cheveux reculée ou os frontaux saillants",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "Menton petit et fuyant, ou trop long et proéminent",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "Visage rond aux joues pleines que vous voulez sculpter, ou pommettes affaissées ou creuses",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Graisse localisée rebelle sur le ventre, la taille ou le dos qui ne réagit pas au sport",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Seins petits, tombants, volumineux ou asymétriques",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "Poitrine proéminente ou relâchée chez l’homme qui ne disparaît pas avec le sport",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "Ventre relâché après la grossesse et les accouchements ou après une forte perte de poids",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Relâchement important des bras ou graisse qui ne réagit pas à l’exercice",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Fort relâchement de la peau des cuisses ou frottements douloureux à la marche",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Fessiers plats, en retrait ou asymétriques",
+        "slug": "bbl"
+      },
+      {
+        "need": "Changements de la zone intime après l’accouchement ou avec l’âge",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "Les lèvres externes ont perdu du volume et paraissent atrophiées ou ridées",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Relâchement après des accouchements naturels répétés",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Inquiétude sur la taille ou la forme du pénis et souhait d’en augmenter le diamètre",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "Pénis court, réellement ou en apparence",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Les opérations se font-elles sous anesthésie générale ?",
+        "a": "Cela dépend de l’intervention et de votre cas. Le lifting du visage (2 à 4 heures) et la rhinoplastie (2 à 3 heures) se font sous anesthésie générale. La chirurgie des oreilles chez l’adulte et les interventions sur les joues se font sous anesthésie locale, et chez le jeune enfant sous anesthésie générale. La chirurgie des paupières utilise une anesthésie locale ou générale. Votre médecin décide ce qui vous convient le mieux."
+      },
+      {
+        "q": "Restera-t-il des cicatrices visibles ?",
+        "a": "Nous plaçons les incisions dans des endroits cachés : autour de l’oreille et à la lisière des cheveux pour le lifting, à l’intérieur des narines pour la rhinoplastie fermée, derrière l’oreille pour l’otoplastie, à l’intérieur de la bouche pour le menton et les joues, dans le pli naturel de la paupière supérieure, sur la ligne du maillot pour l’abdominoplastie, et autour du mamelon ou dans le pli sous-mammaire."
+      },
+      {
+        "q": "Combien de temps dure la convalescence ?",
+        "a": "Elle varie selon l’intervention. Par exemple : attelle nasale de 5 à 7 jours, reprise du travail en quelques jours après la chirurgie des oreilles et de 3 à 5 jours après le traitement de la gynécomastie. Un vêtement médical est nécessaire de 4 à 6 semaines après un remodelage corporel, et il faut éviter de porter des charges pendant deux mois après une abdominoplastie. Après un lifting, évitez les efforts intenses et le soleil pendant un mois."
+      },
+      {
+        "q": "Comment voir mon nouveau nez avant l’opération ?",
+        "a": "Avant la rhinoplastie, nous réalisons des photographies et une simulation 3D pour vous montrer le résultat attendu et en discuter avec vous."
+      },
+      {
+        "q": "Existe-t-il des alternatives sans chirurgie ?",
+        "a": "Pour certains services, oui : fils tenseurs, HIFU et graisse autologue pour le lifting du visage ; Botox ou fils pour relever le sourcil ; comblement pour les lèvres et le menton ; fils tenseurs ou Botox pour le cou ; et laser pour le resserrement vaginal dans les cas légers. Votre médecin décide de ce qui convient à votre cas."
+      },
+      {
+        "q": "L’abdominoplastie et les liftings des bras et des cuisses conviennent-ils après une forte perte de poids ?",
+        "a": "Oui. Ces opérations sont conçues pour traiter la peau relâchée après une grossesse ou une forte perte de poids, y compris après une sleeve gastrectomie."
+      },
+      {
+        "q": "Peut-on combiner plusieurs interventions ?",
+        "a": "Dans certains cas, oui. Par exemple, le lifting du cou est souvent associé au lifting du visage pour un résultat jeune et harmonieux. Votre médecin en décide après avoir évalué votre cas."
+      },
+      {
+        "q": "Les interventions de la zone intime sont-elles confidentielles ?",
+        "a": "Oui. Les attentes et les résultats sont discutés en toute confidentialité avec les médecins spécialistes, et vous ne devez présenter aucune infection urinaire ou génitale active avant le rendez-vous."
+      }
+    ]
   }
 }

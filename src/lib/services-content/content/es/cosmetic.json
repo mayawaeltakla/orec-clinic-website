@@ -947,5 +947,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "La solución definitiva para los signos del envejecimiento y la flacidez profunda, con incisiones ocultas alrededor de la oreja y opciones no quirúrgicas.",
+      "brow-lift": "Devuelve las cejas a su posición natural para realzar los ojos y rejuvenecer la mitad superior del rostro.",
+      "rhinoplasty": "Remodela la nariz para que armonice con tus rasgos y corrige problemas funcionales como la desviación del tabique y la dificultad para respirar.",
+      "otoplasty": "Remodela el cartílago y acerca las orejas a la cabeza para un aspecto más equilibrado.",
+      "lip-aesthetics": "Opciones quirúrgicas y no quirúrgicas para unos labios llenos, de bordes definidos y aspecto natural.",
+      "neck-lift": "Elimina el exceso de piel, tensa los músculos flácidos y redefine la línea de la mandíbula para un perfil marcado y atractivo.",
+      "blepharoplasty": "Solución estética y funcional que elimina el exceso de piel y las bolsas de grasa y devuelve la apertura natural de los ojos.",
+      "forehead-contouring": "Reduce la altura excesiva de la frente o suaviza el hueso prominente para un mejor equilibrio visual del rostro.",
+      "genioplasty": "Reequilibra la zona de la mandíbula inferior con implantes, reposicionamiento óseo o relleno no quirúrgico.",
+      "cheek-enhancement": "Esculpe los pómulos y elimina el exceso de grasa, o recupera el volumen perdido con grasa propia o relleno.",
+      "body-contouring": "Elimina la grasa localizada rebelde y realza las curvas del cuerpo con las técnicas más avanzadas de liposucción y esculpido.",
+      "breast-surgery": "Aumento, elevación o reducción de mamas con las soluciones quirúrgicas más seguras y avanzadas.",
+      "gynecomastia": "Solución rápida y definitiva para las glándulas y la grasa acumuladas en el pecho masculino, con un aspecto firme y masculino.",
+      "tummy-tuck": "Vuelve a unir los músculos separados y retira la piel colgante para un abdomen plano y una cintura armoniosa.",
+      "arm-lift": "Elimina la piel flácida y la grasa colgante para unos brazos firmes acordes con el resto de la figura.",
+      "thigh-lift": "Solución para la flacidez de los muslos internos y externos y la fricción constante y los problemas de movimiento que provoca.",
+      "bbl": "Remodela y eleva los glúteos con grasa propia (BBL) o implantes de silicona.",
+      "vaginal-rejuvenation": "Soluciones estéticas y funcionales para los cambios de la zona íntima tras el parto o con la edad.",
+      "vaginal-fat-filler": "Devuelve a la zona su aspecto lleno y juvenil con grasa propia o relleno médico.",
+      "vaginoplasty": "Reconstruye el soporte muscular interno con estrechamiento quirúrgico, o láser en casos más leves.",
+      "penile-aesthetics": "Soluciones estéticas y quirúrgicas para aumentar el grosor del pene, supervisadas por especialistas en urología y genitales.",
+      "penile-lengthening": "Soluciones estudiadas para aumentar la longitud aparente liberando el ligamento suspensorio o retirando la grasa púbica."
+    },
+    "guideRows": [
+      {
+        "need": "Piel flácida en mejillas y mandíbula, o arrugas profundas alrededor de la boca y la nariz",
+        "slug": "facelift"
+      },
+      {
+        "need": "Tus cejas caen sobre los párpados o tienes arrugas profundas en la frente y entrecejo",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "Joroba en el puente nasal, punta grande, una nariz que no armoniza con tu rostro o dificultad para respirar",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Orejas prominentes, las tuyas o las de tu hijo (a partir de los 5-6 años)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "Labios finos o asimétricos, o gran distancia entre la nariz y la boca",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "Papada o flacidez de la piel y los músculos del cuello",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Párpados caídos o bolsas de grasa bajo los ojos que no desaparecen con descanso ni cremas",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "Frente ancha, línea del cabello retraída o huesos frontales prominentes",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "Barbilla pequeña y retraída, o demasiado larga y prominente",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "Rostro redondo con mejillas llenas que quieres esculpir, o pómulos caídos o hundidos",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Grasa localizada rebelde en abdomen, cintura o espalda que no responde al ejercicio",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Mamas pequeñas, caídas, grandes o asimétricas",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "Pecho prominente o flácido en hombres que no desaparece con el ejercicio",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "Abdomen flácido tras el embarazo y los partos o tras una gran pérdida de peso",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Flacidez severa en los brazos o grasa que no responde al ejercicio",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Gran flacidez en la piel de los muslos o roce doloroso al caminar",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Glúteos planos, retraídos o asimétricos",
+        "slug": "bbl"
+      },
+      {
+        "need": "Cambios en la zona íntima tras el parto o con la edad",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "Los labios externos han perdido volumen y se ven encogidos o arrugados",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Laxitud tras partos naturales repetidos",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Preocupación por el tamaño o la forma del pene y deseo de aumentar su grosor",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "Pene corto real o aparente",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "¿Se realizan las operaciones con anestesia general?",
+        "a": "Depende del procedimiento y de tu caso. El lifting facial (de 2 a 4 horas) y la rinoplastia (de 2 a 3 horas) se hacen con anestesia general. La cirugía de orejas en adultos y los procedimientos de mejillas, con anestesia local; en niños pequeños, con anestesia general. La cirugía de párpados usa local o general. Tu médico decide lo más adecuado para ti."
+      },
+      {
+        "q": "¿Quedarán cicatrices visibles?",
+        "a": "Colocamos las incisiones en lugares ocultos: alrededor de la oreja y en la línea del cabello en el lifting facial, dentro de las fosas nasales en la rinoplastia cerrada, detrás de la oreja en la otoplastia, dentro de la boca en barbilla y mejillas, en el pliegue natural del párpado superior, en la línea del bikini en la abdominoplastia y alrededor del pezón o en el pliegue inferior de la mama."
+      },
+      {
+        "q": "¿Cuánto dura la recuperación?",
+        "a": "Varía según el procedimiento. Por ejemplo: férula nasal de 5 a 7 días, vuelta al trabajo en pocos días tras la cirugía de orejas y de 3 a 5 días tras tratar la ginecomastia. Tras el esculpido corporal se necesita una prenda médica de 4 a 6 semanas, y no cargar peso durante dos meses tras la abdominoplastia. Tras un lifting facial, evita el esfuerzo intenso y el sol durante un mes."
+      },
+      {
+        "q": "¿Cómo puedo ver mi nueva nariz antes de la operación?",
+        "a": "Antes de la rinoplastia hacemos fotografías y una simulación en 3D para mostrarte el resultado previsto y comentarlo contigo."
+      },
+      {
+        "q": "¿Hay alternativas sin cirugía?",
+        "a": "En algunos servicios sí: hilos cosméticos, HIFU y grasa propia para el lifting facial; Botox o hilos para elevar la ceja; relleno para labios y barbilla; hilos tensores o Botox para el cuello; y láser para el estrechamiento vaginal en casos leves. Tu médico decide lo que conviene a tu caso."
+      },
+      {
+        "q": "¿Son adecuados el lifting de abdomen, brazos y muslos tras una gran pérdida de peso?",
+        "a": "Sí. Estas operaciones están pensadas para tratar la piel flácida tras el embarazo o una gran pérdida de peso, incluso tras la cirugía de manga gástrica."
+      },
+      {
+        "q": "¿Se pueden combinar varios procedimientos?",
+        "a": "En algunos casos sí. Por ejemplo, el lifting de cuello suele combinarse con el lifting facial para un resultado juvenil completo. Tu médico lo decide tras evaluar tu caso."
+      },
+      {
+        "q": "¿Son confidenciales los procedimientos de la zona íntima?",
+        "a": "Sí. Las expectativas y los resultados se tratan con total privacidad y confidencialidad con los médicos especialistas, y antes de la cita no debes tener ninguna infección urinaria o genital activa."
+      }
+    ]
   }
 }

@@ -947,5 +947,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "Yaşlanma belirtileri ve derin sarkmalar için kesin çözüm; kulak çevresinde gizli kesiler ve cerrahi olmayan seçenekler.",
+      "brow-lift": "Kaşları doğal konumuna getirerek gözleri öne çıkarır ve yüzün üst yarısını gençleştirir.",
+      "rhinoplasty": "Burnu yüz hatlarınıza uygun şekilde yeniden şekillendirir; septum deviasyonu ve nefes darlığı gibi işlevsel sorunları da düzeltir.",
+      "otoplasty": "Kıkırdağı yeniden şekillendirir ve kulakları başa yaklaştırarak daha dengeli bir görünüm sağlar.",
+      "lip-aesthetics": "Dolgun, belirgin hatlı ve doğal görünümlü dudaklar için cerrahi ve cerrahi olmayan seçenekler.",
+      "neck-lift": "Fazla deriyi alır, gevşemiş kasları sıkılaştırır ve çene hattını yeniden tanımlayarak belirgin, çekici bir profil sağlar.",
+      "blepharoplasty": "Fazla deriyi ve yağ keselerini alarak gözün doğal açıklığını geri kazandıran estetik ve işlevsel çözüm.",
+      "forehead-contouring": "Fazla alın yüksekliğini küçültür veya çıkıntılı kemiği yumuşatarak yüzde daha iyi bir görsel denge sağlar.",
+      "genioplasty": "Alt çene bölgesini implant, kemik yer değiştirme veya cerrahi olmayan dolgu ile dengeler.",
+      "cheek-enhancement": "Yanakları şekillendirir ve fazla yağı alır ya da kaybolan hacmi kendi yağınız veya dolgu ile geri kazandırır.",
+      "body-contouring": "İnatçı bölgesel yağları giderir; en yeni liposuction ve şekillendirme teknikleriyle vücut hatlarını belirginleştirir.",
+      "breast-surgery": "En güvenli ve gelişmiş cerrahi çözümlerle meme büyütme, kaldırma veya küçültme.",
+      "gynecomastia": "Erkek göğsünde biriken bez ve yağ için hızlı ve kesin çözüm; sıkı ve erkeksi bir görünüm.",
+      "tummy-tuck": "Ayrılmış kasları yeniden diker ve sarkan deriyi alarak düz bir karın ve uyumlu bir bel sağlar.",
+      "arm-lift": "Gevşek deriyi ve sarkan yağı alarak vücudun geri kalanıyla uyumlu, sıkı kollar sağlar.",
+      "thigh-lift": "İç ve dış uyluk sarkmaları ile bunların neden olduğu sürekli sürtünme ve hareket sorunları için çözüm.",
+      "bbl": "Kalçayı kendi yağınızla (BBL) veya silikon implantlarla şekillendirir ve yükseltir.",
+      "vaginal-rejuvenation": "Doğum sonrası veya yaşla birlikte genital bölgede oluşan değişiklikler için estetik ve işlevsel çözümler.",
+      "vaginal-fat-filler": "Bölgenin dolgun ve genç görünümünü kendi yağınız veya tıbbi dolgu ile geri kazandırır.",
+      "vaginoplasty": "İç kas desteğini cerrahi daraltma ile yeniden kurar; daha hafif vakalarda lazer seçeneği vardır.",
+      "penile-aesthetics": "Üroloji ve genital uzmanlarının gözetiminde penis çevresini artırmaya yönelik estetik ve cerrahi çözümler.",
+      "penile-lengthening": "Süspansuvar ligamanın gevşetilmesi veya pubik yağın alınması ile görünür boyu artırmaya yönelik planlı çözümler."
+    },
+    "guideRows": [
+      {
+        "need": "Yanak ve çenede sarkık deri ya da ağız ve burun çevresinde derin çizgiler",
+        "slug": "facelift"
+      },
+      {
+        "need": "Kaşlarınız göz kapaklarının üzerine düşmüş veya derin alın ve çatık kaş çizgileriniz var",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "Burun sırtında kemer, iri burun ucu, yüzünüze uymayan bir burun veya nefes darlığı",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Çıkıntılı kulaklar; sizin ya da çocuğunuzun (5-6 yaşından sonra)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "İnce veya asimetrik dudaklar ya da burun ile ağız arasında uzun mesafe",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "Çift çene veya boyun derisi ve kaslarında sarkma",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Dinlenmekle veya kremlerle geçmeyen sarkık göz kapakları ya da göz altı yağ torbaları",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "Geniş alın, geriye çekilmiş saç çizgisi veya çıkıntılı alın kemikleri",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "Küçük ve geride çene ya da fazla uzun ve çıkıntılı çene",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "Şekillendirmek istediğiniz dolgun yanaklı yuvarlak yüz ya da sarkık veya çökük elmacık kemikleri",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Karın, bel veya sırtta sporla geçmeyen inatçı bölgesel yağ",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Küçük, sarkık, büyük veya asimetrik göğüsler",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "Erkeklerde sporla geçmeyen göğüs çıkıntısı veya sarkması",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "Hamilelik ve doğumlardan sonra veya büyük kilo kaybından sonra sarkık karın",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Kollarda şiddetli sarkma veya egzersize yanıt vermeyen yağ",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Uyluk derisinde şiddetli gevşeme veya yürürken ağrılı sürtünme",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Düz, geride kalmış veya iki yanı asimetrik kalça",
+        "slug": "bbl"
+      },
+      {
+        "need": "Doğum sonrası veya yaşla birlikte genital bölgede değişiklikler",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "Dış dudaklar hacim kaybetmiş, çökmüş veya kırışık görünüyor",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Tekrarlayan normal doğumlar sonrası gevşeme",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Penis boyutu veya şekli konusunda endişe ve çevresini artırma isteği",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "Gerçek veya görünür penis kısalığı",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Ameliyatlar genel anestezi altında mı yapılır?",
+        "a": "İşleme ve durumunuza göre değişir. Yüz germe (2 ila 4 saat) ve burun estetiği (2 ila 3 saat) genel anestezi altında yapılır. Yetişkinlerde kulak estetiği ve yanak işlemleri lokal anestezi ile, küçük çocuklarda genel anestezi ile yapılır. Göz kapağı ameliyatı lokal veya genel anestezi ile yapılır. Size en uygun olanı doktorunuz belirler."
+      },
+      {
+        "q": "Görünür iz kalır mı?",
+        "a": "Kesileri gizli yerlere yerleştiririz: yüz germede kulak çevresine ve saç çizgisine, kapalı rinoplastide burun deliklerinin içine, kulak estetiğinde kulağın arkasına, çene ve yanaklarda ağız içine, üst göz kapağının doğal kıvrımına, karın germede bikini çizgisine, göğüste ise meme ucu çevresine veya meme altı kıvrımına."
+      },
+      {
+        "q": "İyileşme süreci ne kadar sürer?",
+        "a": "İşleme göre değişir. Örneğin: burun splinti 5 ila 7 gün, kulak ameliyatından sonra birkaç günde, jinekomasti tedavisinden sonra 3 ila 5 günde işe dönüş. Vücut şekillendirmeden sonra 4 ila 6 hafta tıbbi korse gerekir; karın germeden sonra iki ay ağır kaldırmaktan kaçınılır. Yüz germeden sonra bir ay boyunca yorucu aktivite ve güneşten kaçının."
+      },
+      {
+        "q": "Ameliyattan önce yeni burnumu nasıl görebilirim?",
+        "a": "Burun estetiğinden önce fotoğraf çekimi ve 3 boyutlu simülasyon yaparak beklenen sonucu size gösterir ve sizinle görüşürüz."
+      },
+      {
+        "q": "Ameliyatsız alternatifler var mı?",
+        "a": "Bazı hizmetlerde var: yüz germe için estetik iplikler, HIFU ve kendi yağınız; kaş kaldırma için botoks veya iplikler; dudak ve çene için dolgu; boyun için germe iplikleri veya botoks; hafif vakalarda vajinal daraltma için lazer. Durumunuza uygun olanı doktorunuz belirler."
+      },
+      {
+        "q": "Büyük kilo kaybından sonra karın, kol ve uyluk germe uygun mu?",
+        "a": "Evet. Bu ameliyatlar, hamilelik veya büyük kilo kaybı sonrası, tüp mide ameliyatı sonrası dahil, oluşan sarkık deriyi tedavi etmek için tasarlanmıştır."
+      },
+      {
+        "q": "Birden fazla işlem birleştirilebilir mi?",
+        "a": "Bazı durumlarda evet. Örneğin boyun germe, bütünsel ve genç bir sonuç için sıklıkla yüz germe ile birlikte yapılır. Bunu doktorunuz durumunuzu değerlendirdikten sonra belirler."
+      },
+      {
+        "q": "Genital bölge işlemleri gizli tutulur mu?",
+        "a": "Evet. Beklentiler ve sonuçlar uzman doktorlarla tam bir gizlilik ve mahremiyet içinde görüşülür; randevudan önce idrar yolu veya genital bölgede aktif bir enfeksiyonunuz olmamalıdır."
+      }
+    ]
   }
 }
