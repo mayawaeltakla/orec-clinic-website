@@ -187,8 +187,18 @@ async function translateOne(post: { title: string; excerpt: string; body: string
   const idx = texts.map((t, i) => (t.trim() ? i : -1)).filter((i) => i >= 0)
   const input = idx.map((i) => texts[i])
   let translated: string[]
-  if (useDeepl()) translated = await deepl(input, target.deepl)
-  else {
+  if (useDeepl()) {
+    try {
+      translated = await deepl(input, target.deepl)
+    } catch (e) {
+      // DeepL refused (bad key, quota…): try the open engines before giving up, and report both errors.
+      try {
+        translated = await libre(input, target.libre)
+      } catch {
+        throw new Error(`${(e as Error).message}`)
+      }
+    }
+  } else {
     try {
       translated = await libre(input, target.libre)
     } catch (e) {
@@ -224,4 +234,24 @@ export async function translatePost(post: { title: string; excerpt: string; body
   }
   await Promise.all([worker(), worker(), worker()])
   return { translations, errors }
+}
+
+
+/** Admin-only health check: which engine is used and whether it answers. Never exposes secrets. */
+export async function translationDiagnostics() {
+  const key = process.env.DEEPL_API_KEY
+  const out: { engine: 'deepl' | 'libretranslate'; deeplKey: 'absent' | 'free' | 'pro' | 'has-spaces-or-quotes'; libreUrlSet: boolean; ok: boolean; sample?: string; error?: string } = {
+    engine: useDeepl() ? 'deepl' : 'libretranslate',
+    deeplKey: !key ? 'absent' : /[\s"']/.test(key) ? 'has-spaces-or-quotes' : key.endsWith(':fx') ? 'free' : 'pro',
+    libreUrlSet: Boolean(process.env.LIBRETRANSLATE_URL),
+    ok: false,
+  }
+  try {
+    const r = useDeepl() ? await deepl(['مرحبا بكم في عيادة أوريك'], 'EN-US') : await libre(['مرحبا بكم في عيادة أوريك'], 'en')
+    out.sample = r[0]
+    out.ok = Boolean(r[0])
+  } catch (e) {
+    out.error = (e as Error).message
+  }
+  return out
 }
