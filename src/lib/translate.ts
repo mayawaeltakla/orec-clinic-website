@@ -3,7 +3,7 @@ import type { BlogPost } from '@/lib/blog-db'
 /**
  * Automatic translation Arabic → site languages.
  *
- * Default (open source, no account, no API key): the public LibreTranslate server
+ * Default (no account, no API key): Google’s public endpoint, then the public LibreTranslate server
  * https://translate.fedilab.app — override with LIBRETRANSLATE_URL.
  * Languages without a direct ar→xx model are translated through English (ar→en→xx).
  * Optional: set DEEPL_API_KEY (and no LIBRETRANSLATE_URL) to use DeepL instead.
@@ -171,6 +171,61 @@ async function deepl(texts: string[], target: string): Promise<string[]> {
   return out
 }
 
+/** Google Translate public web endpoint — free, no account or key. Several lines per request (joined by newlines). */
+async function googleCall(text: string, target: string): Promise<string> {
+  const res = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=ar&tl=${target}&dt=t`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+    body: `q=${encodeURIComponent(text)}`,
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    cache: 'no-store',
+  })
+  if (!res.ok) throw new Error(`Google HTTP ${res.status}`)
+  const j = (await res.json()) as unknown
+  const segs = Array.isArray(j) && Array.isArray(j[0]) ? (j[0] as unknown[]) : null
+  if (!segs) throw new Error('Google: unexpected response')
+  return segs.map((x) => (Array.isArray(x) && typeof x[0] === 'string' ? x[0] : '')).join('')
+}
+
+async function google(texts: string[], target: string): Promise<string[]> {
+  const out: string[] = []
+  let i = 0
+  while (i < texts.length) {
+    const batch: string[] = []
+    let size = 0
+    while (i < texts.length && (batch.length === 0 || size + texts[i].length < 3500)) {
+      batch.push(texts[i])
+      size += texts[i].length + 1
+      i++
+    }
+    const lines = (await googleCall(batch.join('\n'), target)).split('\n')
+    if (lines.length === batch.length) out.push(...lines.map((l) => l.trim()))
+    else for (const t of batch) out.push((await googleCall(t, target)).trim()) // line count changed → one by one
+  }
+  return out
+}
+
+/** Keyless engines in order: Google → LibreTranslate → MyMemory. An explicit LIBRETRANSLATE_URL uses only that server. */
+async function openChain(texts: string[], target: string): Promise<{ out: string[]; via: string }> {
+  if (process.env.LIBRETRANSLATE_URL) return { out: await libre(texts, target), via: 'libretranslate' }
+  const errors: string[] = []
+  const engines: [string, () => Promise<string[]>][] = [
+    ['google', () => google(texts, target)],
+    ['libretranslate', () => libre(texts, target)],
+    ['mymemory', () => myMemory(texts, target)],
+  ]
+  for (const [name, run] of engines) {
+    try {
+      const out = await run()
+      if (out.length === texts.length && out.every((t, k) => t || !texts[k].trim())) return { out, via: name }
+      errors.push(`${name}: empty or incomplete result`)
+    } catch (e) {
+      errors.push(`${name}: ${(e as Error).message}`.slice(0, 160))
+    }
+  }
+  throw new Error(errors.join(' | '))
+}
+
 type Line = { raw: string; prefix: string; text: string; translate: boolean }
 
 function parseBody(body: string): Line[] {
@@ -193,19 +248,12 @@ async function translateOne(post: { title: string; excerpt: string; body: string
     } catch (e) {
       // DeepL refused (bad key, quota…): try the open engines before giving up, and report both errors.
       try {
-        translated = await libre(input, target.libre)
+        translated = (await openChain(input, target.libre)).out
       } catch {
         throw new Error(`${(e as Error).message}`)
       }
     }
-  } else {
-    try {
-      translated = await libre(input, target.libre)
-    } catch (e) {
-      if (process.env.LIBRETRANSLATE_URL) throw e
-      translated = await myMemory(input, target.libre)
-    }
-  }
+  } else translated = (await openChain(input, target.libre)).out
   const result = texts.map((t) => t)
   idx.forEach((i, k) => (result[i] = translated[k]))
   let n = 2
@@ -240,16 +288,24 @@ export async function translatePost(post: { title: string; excerpt: string; body
 /** Admin-only health check: which engine is used and whether it answers. Never exposes secrets. */
 export async function translationDiagnostics() {
   const key = process.env.DEEPL_API_KEY
-  const out: { engine: 'deepl' | 'libretranslate'; deeplKey: 'absent' | 'free' | 'pro' | 'has-spaces-or-quotes'; libreUrlSet: boolean; ok: boolean; sample?: string; error?: string } = {
-    engine: useDeepl() ? 'deepl' : 'libretranslate',
+  const out: { engine: 'deepl' | 'keyless'; deeplKey: 'absent' | 'free' | 'pro' | 'has-spaces-or-quotes'; libreUrlSet: boolean; ok: boolean; via?: string; sample?: string; error?: string } = {
+    engine: useDeepl() ? 'deepl' : 'keyless',
     deeplKey: !key ? 'absent' : /[\s"']/.test(key) ? 'has-spaces-or-quotes' : key.endsWith(':fx') ? 'free' : 'pro',
     libreUrlSet: Boolean(process.env.LIBRETRANSLATE_URL),
     ok: false,
   }
   try {
-    const r = useDeepl() ? await deepl(['مرحبا بكم في عيادة أوريك'], 'EN-US') : await libre(['مرحبا بكم في عيادة أوريك'], 'en')
-    out.sample = r[0]
-    out.ok = Boolean(r[0])
+    const text = ['مرحبا بكم في عيادة أوريك', 'زراعة الأسنان السويسرية']
+    if (useDeepl()) {
+      const r = await deepl(text, 'EN-US')
+      out.via = 'deepl'
+      out.sample = r.join(' | ')
+    } else {
+      const r = await openChain(text, 'en')
+      out.via = r.via
+      out.sample = r.out.join(' | ')
+    }
+    out.ok = Boolean(out.sample)
   } catch (e) {
     out.error = (e as Error).message
   }
