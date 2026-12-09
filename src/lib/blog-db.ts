@@ -6,6 +6,8 @@
  * Env (set automatically by the Vercel ↔ Neon integration): POSTGRES_URL or DATABASE_URL.
  */
 
+import { MANUAL_POSTS } from './blog-manual'
+
 export interface BlogPost {
   id: number
   slug: string
@@ -98,8 +100,14 @@ function map(r: Record<string, string | null>): BlogPost {
     image: r.image || null,
     published: r.published === 'true' || r.published === 't',
     date: String(r.date ?? ''),
-    translations: parseTranslations(r.translations),
+    translations: withManual(String(r.title), parseTranslations(r.translations)),
   }
+}
+
+/** Hand-written translations (src/lib/blog-manual.ts) win over machine ones. */
+function withManual(title: string, t: BlogPost['translations']): BlogPost['translations'] {
+  const m = MANUAL_POSTS.find((p) => title.trim().startsWith(p.match))
+  return m ? { ...t, ...m.translations } : t
 }
 
 function parseTranslations(raw: string | null | undefined): BlogPost['translations'] {
