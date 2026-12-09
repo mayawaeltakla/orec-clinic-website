@@ -278,7 +278,10 @@ export async function translatePost(post: { title: string; excerpt: string; body
       const [code, target] = job
       try {
         const t = await translateOne(post, target)
-        if (t.title && t.title !== post.title) translations[code] = t
+        // A text with no Arabic letters (e.g. a Latin-only title) legitimately comes back unchanged.
+        const hasArabic = /[\u0600-\u06FF]/.test(`${post.title}${post.excerpt}${post.body}`)
+        const changed = t.title !== post.title || t.excerpt !== post.excerpt || t.body !== post.body
+        if (t.title && (changed || !hasArabic)) translations[code] = t
         else errors.push(`${code}: empty or unchanged result`)
       } catch (e) {
         errors.push(`${code}: ${(e as Error).message}`)
