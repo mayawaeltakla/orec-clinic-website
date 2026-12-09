@@ -1,5 +1,5 @@
 /** Hand-written translations of articles whose automatic translation was not available.
- * Matched by the start of the Arabic title; they override any machine translation. */
+ * Matched by the start of the Arabic title (leading Markdown marks such as "# " are ignored); they override any machine translation. */
 export const MANUAL_POSTS: { match: string; translations: Record<string, { title: string; excerpt: string; body: string }> }[] = [
   {
     "match": "زراعة الأسنان السويسرية شتراومان",

@@ -106,7 +106,9 @@ function map(r: Record<string, string | null>): BlogPost {
 
 /** Hand-written translations (src/lib/blog-manual.ts) win over machine ones. */
 function withManual(title: string, t: BlogPost['translations']): BlogPost['translations'] {
-  const m = MANUAL_POSTS.find((p) => title.trim().startsWith(p.match))
+  // The saved title may start with Markdown marks (e.g. "# ", "**") — strip them before comparing.
+  const plain = title.replace(/^[\s#>*_`-]+/, '').trim()
+  const m = MANUAL_POSTS.find((p) => plain.startsWith(p.match))
   return m ? { ...t, ...m.translations } : t
 }
 
