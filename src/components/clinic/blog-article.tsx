@@ -2,7 +2,8 @@
 
 import type { ReactNode } from 'react'
 import { useLanguage } from './language-context'
-import { PageBanner } from './page-banner'
+import { ImageBanner } from './page-banner'
+import { BANNERS } from '@/lib/banners'
 import { SECTION_LABELS } from '@/lib/i18n/section-labels'
 import { localizePost, type BlogPost } from '@/lib/blog-db'
 
@@ -52,7 +53,7 @@ export function BlogArticle({ post }: { post: BlogPost }) {
   const loc = localizePost(post, lang.code)
   return (
     <>
-      <PageBanner image="/orec-exterior.jpg" title={L.blogTitle} titleAs="p" crumbs={[{ label: L.blogTitle, href: '/blog' }]} />
+      <ImageBanner art={BANNERS.blog} title={L.blogTitle} titleAs="p" crumbs={[{ label: L.blogTitle, href: '/blog' }]} />
     <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-14" dir={loc.lang === 'ar' ? 'rtl' : 'ltr'} lang={loc.lang}>
       <h1 className="text-3xl font-extrabold leading-snug sm:text-4xl">
         <span className="text-gold-grad">{loc.title}</span>
