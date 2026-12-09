@@ -983,5 +983,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "Ostateczne rozwiązanie przy oznakach starzenia i głębokim opadaniu skóry: ukryte cięcia wokół ucha i opcje niechirurgiczne.",
+      "brow-lift": "Przywraca brwi do naturalnej pozycji, podkreśla oczy i odmładza górną połowę twarzy.",
+      "rhinoplasty": "Modeluje nos tak, by pasował do rysów twarzy, i koryguje problemy czynnościowe, jak skrzywiona przegroda i trudności w oddychaniu.",
+      "otoplasty": "Modeluje chrząstkę i przybliża uszy do głowy dla bardziej harmonijnego wyglądu.",
+      "lip-aesthetics": "Opcje chirurgiczne i niechirurgiczne dla pełnych ust o wyraźnych konturach i naturalnym wyglądzie.",
+      "neck-lift": "Usuwa nadmiar skóry, napina rozluźnione mięśnie i na nowo definiuje linię żuchwy dla wyrazistego, atrakcyjnego profilu.",
+      "blepharoplasty": "Estetyczne i czynnościowe rozwiązanie usuwające nadmiar skóry i woreczki tłuszczowe oraz przywracające oku naturalne otwarcie.",
+      "forehead-contouring": "Zmniejsza nadmierną wysokość czoła lub wygładza wystające kości dla lepszej równowagi optycznej twarzy.",
+      "genioplasty": "Przywraca równowagę w obrębie żuchwy za pomocą implantów, przesunięcia kości lub niechirurgicznego wypełniacza.",
+      "cheek-enhancement": "Modeluje policzki i usuwa nadmiar tłuszczu albo przywraca utraconą objętość własnym tłuszczem lub wypełniaczem.",
+      "body-contouring": "Usuwa uporczywy tłuszcz miejscowy i podkreśla krzywizny ciała najnowszymi technikami liposukcji i modelowania.",
+      "breast-surgery": "Powiększenie, podniesienie lub zmniejszenie piersi najbezpieczniejszymi i najnowocześniejszymi metodami chirurgicznymi.",
+      "gynecomastia": "Szybkie, ostateczne rozwiązanie przy powiększonych gruczołach i tłuszczu w męskiej klatce piersiowej – jędrny, męski wygląd.",
+      "tummy-tuck": "Zszywa rozstąpione mięśnie i usuwa zwisającą skórę dla płaskiego brzucha i harmonijnej talii.",
+      "arm-lift": "Usuwa wiotką skórę i zwisający tłuszcz dla jędrnych ramion pasujących do reszty sylwetki.",
+      "thigh-lift": "Rozwiązanie przy wiotkości wewnętrznej i zewnętrznej strony ud oraz związanym z nią ciągłym otarciom i problemom z ruchem.",
+      "bbl": "Modeluje i unosi pośladki własnym tłuszczem (BBL) lub implantami silikonowymi.",
+      "vaginal-rejuvenation": "Estetyczne i czynnościowe rozwiązania zmian w okolicy intymnej po porodach lub z wiekiem.",
+      "vaginal-fat-filler": "Przywraca okolicy pełny, młody wygląd własnym tłuszczem lub medycznym wypełniaczem.",
+      "vaginoplasty": "Odbudowuje wewnętrzne podparcie mięśniowe przez chirurgiczne zwężenie, a w łagodniejszych przypadkach laserem.",
+      "penile-aesthetics": "Estetyczne i chirurgiczne rozwiązania zwiększające obwód prącia pod nadzorem specjalistów urologii i narządów płciowych.",
+      "penile-lengthening": "Przemyślane rozwiązania zwiększające widoczną długość przez zwolnienie więzadła zawieszającego lub usunięcie tłuszczu łonowego."
+    },
+    "guideRows": [
+      {
+        "need": "Wiotka skóra na policzkach i żuchwie lub głębokie zmarszczki wokół ust i nosa",
+        "slug": "facelift"
+      },
+      {
+        "need": "Twoje brwi opadają na powieki albo masz głębokie zmarszczki czoła i mimiczne między brwiami",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "Garb na grzbiecie nosa, duża końcówka, nos niepasujący do twarzy lub trudności w oddychaniu",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Odstające uszy – Twoje lub Twojego dziecka (od 5–6 roku życia)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "Cienkie lub asymetryczne usta albo duży odstęp między nosem a ustami",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "Podwójny podbródek lub wiotka skóra i mięśnie szyi",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Opadające powieki lub worki tłuszczowe pod oczami, które nie znikają po odpoczynku ani po kremach",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "Szerokie czoło, cofnięta linia włosów lub wystające kości czołowe",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "Mały, cofnięty podbródek albo zbyt długi i wystający",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "Okrągła twarz z pełnymi policzkami, które chcesz wymodelować, albo opadające lub zapadnięte kości policzkowe",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Uporczywy tłuszcz miejscowy na brzuchu, w talii lub na plecach, niereagujący na sport",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Małe, opadające, duże lub asymetryczne piersi",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "Wystająca lub wiotka klatka piersiowa u mężczyzn, niezanikająca po sporcie",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "Wiotki brzuch po ciąży i porodach lub po dużej utracie wagi",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Silna wiotkość ramion lub tłuszcz niereagujący na ćwiczenia",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Silne zwiotczenie skóry ud lub bolesne otarcia podczas chodzenia",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Płaskie, cofnięte lub asymetryczne pośladki",
+        "slug": "bbl"
+      },
+      {
+        "need": "Zmiany w okolicy intymnej po porodach lub z wiekiem",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "Zewnętrzne wargi straciły objętość i wyglądają na zapadnięte lub pomarszczone",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Rozluźnienie po wielokrotnych porodach naturalnych",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Obawa o rozmiar lub kształt prącia i chęć zwiększenia jego obwodu",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "Rzeczywiście lub pozornie krótkie prącie",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Czy operacje wykonuje się w znieczuleniu ogólnym?",
+        "a": "Zależy to od zabiegu i Twojego przypadku. Lifting twarzy (2–4 godziny) i rynoplastykę (2–3 godziny) wykonuje się w znieczuleniu ogólnym. Operacje uszu u dorosłych i zabiegi na policzkach – w znieczuleniu miejscowym, u małych dzieci – ogólnym. Operacje powiek – w znieczuleniu miejscowym lub ogólnym. Co będzie dla Ciebie najlepsze, zdecyduje lekarz."
+      },
+      {
+        "q": "Czy pozostaną widoczne blizny?",
+        "a": "Cięcia umieszczamy w ukrytych miejscach: wokół ucha i przy linii włosów przy liftingu, wewnątrz nozdrzy w rynoplastyce zamkniętej, za uchem w otoplastyce, wewnątrz ust przy podbródku i policzkach, w naturalnej fałdzie górnej powieki, na linii bikini w plastyce brzucha oraz wokół sutka lub w fałdzie podpiersiowej."
+      },
+      {
+        "q": "Jak długo trwa rekonwalescencja?",
+        "a": "Zależy od zabiegu. Na przykład: szyna nosowa 5–7 dni, powrót do pracy po operacji uszu po kilku dniach, a po leczeniu ginekomastii po 3–5 dniach. Po modelowaniu ciała potrzebny jest medyczny gorset przez 4–6 tygodni, a po plastyce brzucha przez dwa miesiące nie wolno podnosić ciężarów. Po liftingu twarzy przez miesiąc unikaj intensywnego wysiłku i słońca."
+      },
+      {
+        "q": "Jak zobaczyć mój nowy nos przed operacją?",
+        "a": "Przed rynoplastyką wykonujemy zdjęcia i symulację 3D, aby pokazać oczekiwany efekt i omówić go z Tobą."
+      },
+      {
+        "q": "Czy są alternatywy bez operacji?",
+        "a": "W niektórych usługach tak: nici kosmetyczne, HIFU i własny tłuszcz do liftingu twarzy; botoks lub nici do uniesienia brwi; wypełniacz do ust i podbródka; nici napinające lub botoks na szyję; laser do zwężenia pochwy w łagodnych przypadkach. Co pasuje do Twojego przypadku, zdecyduje lekarz."
+      },
+      {
+        "q": "Czy plastyka brzucha oraz lifting ramion i ud nadają się po dużej utracie wagi?",
+        "a": "Tak. Te operacje służą leczeniu wiotkiej skóry po ciąży lub dużej utracie wagi, także po operacji rękawowej."
+      },
+      {
+        "q": "Czy można łączyć kilka zabiegów?",
+        "a": "W niektórych przypadkach tak. Lifting szyi jest na przykład często łączony z liftingiem twarzy dla kompleksowo odmłodzonego efektu. Decyduje o tym lekarz po ocenie Twojego przypadku."
+      },
+      {
+        "q": "Czy zabiegi w okolicy intymnej są poufne?",
+        "a": "Tak. Oczekiwania i efekty omawia się z lekarzami specjalistami w pełnej prywatności i poufności, a przed wizytą nie możesz mieć aktywnej infekcji układu moczowego ani płciowego."
+      }
+    ]
   }
 }

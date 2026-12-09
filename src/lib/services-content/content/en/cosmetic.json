@@ -983,5 +983,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "The ultimate solution for signs of ageing and deep sagging, with hidden incisions around the ear and non-surgical options.",
+      "brow-lift": "Repositions the eyebrows to their natural place to highlight the eyes and rejuvenate the upper half of the face.",
+      "rhinoplasty": "Reshapes the nose to suit your features while correcting functional problems such as a deviated septum and breathing difficulty.",
+      "otoplasty": "Reshapes the cartilage and sets the ears closer to the head for a more balanced look.",
+      "lip-aesthetics": "Surgical and non-surgical options for full lips with defined edges and a natural look.",
+      "neck-lift": "Removes excess skin, tightens slack muscles and redefines the jawline for a sharp, attractive profile.",
+      "blepharoplasty": "A cosmetic and functional solution that removes excess skin and fat pockets and restores the eye’s natural openness.",
+      "forehead-contouring": "Reduces excess forehead height or smooths prominent bone for a better visual balance of the face.",
+      "genioplasty": "Rebalances the lower jaw area with implants, bone repositioning or non-surgical filler.",
+      "cheek-enhancement": "Sculpts the cheeks and removes excess fat, or restores lost volume with your own fat or filler.",
+      "body-contouring": "Removes stubborn localised fat and brings out the body’s curves with the latest liposuction and sculpting techniques.",
+      "breast-surgery": "Breast augmentation, lift or reduction using the safest, most advanced surgical solutions.",
+      "gynecomastia": "A quick, definitive solution for enlarged glands and fat in the male chest, for a firm, masculine look.",
+      "tummy-tuck": "Re-sews separated muscles and removes hanging skin for a flat abdomen and a balanced waist.",
+      "arm-lift": "Removes slack skin and sagging fat for toned arms that match the rest of your figure.",
+      "thigh-lift": "A solution for sagging inner and outer thighs and the constant friction and movement problems they cause.",
+      "bbl": "Reshapes and lifts the buttocks with your own fat (BBL) or silicone implants.",
+      "vaginal-rejuvenation": "Cosmetic and functional solutions for changes in the intimate area after childbirth or with age.",
+      "vaginal-fat-filler": "Restores the area’s full, youthful look with your own fat or medical filler.",
+      "vaginoplasty": "Rebuilds the internal muscular support by surgical tightening, or laser for milder cases.",
+      "penile-aesthetics": "Cosmetic and surgical solutions to increase penile girth, supervised by urology and genital specialists.",
+      "penile-lengthening": "Considered solutions to increase apparent length by releasing the suspensory ligament or removing pubic fat."
+    },
+    "guideRows": [
+      {
+        "need": "Sagging skin on the cheeks and jaw, or deep lines around the mouth and nose",
+        "slug": "facelift"
+      },
+      {
+        "need": "Your eyebrows sit low over the eyelids, or you have deep forehead lines and frown lines",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "A bump on the nasal bridge, a large tip, a nose that does not suit your face, or breathing difficulty",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Prominent ears — yours or your child’s (from age 5–6)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "Thin or asymmetrical lips, or a long distance between nose and mouth",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "A double chin or sagging neck skin and muscles",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Drooping eyelids or fat bags under the eyes that do not go away with rest or creams",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "A wide forehead, a receding hairline or prominent forehead bones",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "A small, receding chin — or a chin that is too long and prominent",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "A round face with full cheeks you want to sculpt, or sagging or hollow cheekbones",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Stubborn localised fat on the abdomen, waist or back that does not respond to exercise",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Small, sagging, large or uneven breasts",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "A prominent or sagging chest in men that does not go away with exercise",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "A sagging abdomen after pregnancy and births or after major weight loss",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Severe sagging in the arms, or fat that does not respond to exercise",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Severe looseness in the thigh skin or painful chafing when walking",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Flat, receding or uneven buttocks",
+        "slug": "bbl"
+      },
+      {
+        "need": "Changes in the intimate area after childbirth or with age",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "The outer lips have lost volume and look shrunken or wrinkled",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Looseness after repeated natural births",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Concern about penile size or shape and a wish to increase girth",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "A true or apparent short penis",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Are operations performed under general anaesthesia?",
+        "a": "It depends on the procedure and your case. A facelift (2 to 4 hours) and rhinoplasty (2 to 3 hours) are under general anaesthesia. Ear surgery for adults and cheek procedures are under local anaesthesia, and for young children under general anaesthesia. Eyelid surgery uses local or general. Your doctor decides what suits you best."
+      },
+      {
+        "q": "Will visible scars remain?",
+        "a": "We place incisions in hidden places: around the ear and at the hairline for a facelift, inside the nostrils in closed rhinoplasty, behind the ear for ear surgery, inside the mouth for chin and cheeks, in the natural fold of the upper eyelid, at the bikini line for a tummy tuck, and around the nipple or in the lower breast fold."
+      },
+      {
+        "q": "How long is the recovery?",
+        "a": "It varies by procedure. For example: a nasal splint for 5 to 7 days, return to work within a few days after ear surgery and 3 to 5 days after gynecomastia treatment. A medical garment is needed for 4 to 6 weeks after body contouring, and no heavy lifting for two months after a tummy tuck. After a facelift, avoid strenuous activity and sun for a month."
+      },
+      {
+        "q": "How can I see my new nose before the operation?",
+        "a": "Before rhinoplasty we take photographs and run a 3D simulation to show the expected result and discuss it with you."
+      },
+      {
+        "q": "Are there non-surgical alternatives?",
+        "a": "For some services, yes: cosmetic threads, HIFU and your own fat for facelifting; Botox or threads to lift the brow; filler for the lips and chin; tightening threads or Botox for the neck; and laser for vaginal tightening in mild cases. Your doctor decides what suits your case."
+      },
+      {
+        "q": "Are tummy, arm and thigh lifts suitable after major weight loss?",
+        "a": "Yes. These operations are designed to treat sagging skin after pregnancy or major weight loss, including after sleeve surgery."
+      },
+      {
+        "q": "Can several procedures be combined?",
+        "a": "In some cases, yes. A neck lift, for instance, is often combined with a facelift for a complete, youthful result. Your doctor decides this after assessing your case."
+      },
+      {
+        "q": "Are intimate-area procedures confidential?",
+        "a": "Yes. Expectations and outcomes are discussed in complete privacy and confidentiality with the specialist doctors, and you must be free of any active urinary or genital infection before the appointment."
+      }
+    ]
   }
 }

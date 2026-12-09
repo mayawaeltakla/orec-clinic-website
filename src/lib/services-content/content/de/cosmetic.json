@@ -983,5 +983,155 @@
         }
       ]
     }
+  },
+  "own": {
+    "serviceBlurbs": {
+      "facelift": "Die endgültige Lösung bei Alterserscheinungen und tiefer Erschlaffung, mit versteckten Schnitten rund um das Ohr und nicht-operativen Optionen.",
+      "brow-lift": "Bringt die Augenbrauen in ihre natürliche Position zurück, betont die Augen und verjüngt die obere Gesichtshälfte.",
+      "rhinoplasty": "Formt die Nase passend zu Ihren Gesichtszügen und behebt funktionelle Probleme wie eine Nasenscheidewandverkrümmung und Atembeschwerden.",
+      "otoplasty": "Formt den Knorpel neu und legt die Ohren näher an den Kopf an – für ein harmonischeres Erscheinungsbild.",
+      "lip-aesthetics": "Operative und nicht-operative Optionen für volle Lippen mit klaren Konturen und natürlichem Aussehen.",
+      "neck-lift": "Entfernt überschüssige Haut, strafft erschlaffte Muskeln und definiert die Kieferlinie für ein markantes, attraktives Profil.",
+      "blepharoplasty": "Eine ästhetische und funktionelle Lösung, die überschüssige Haut und Fettpolster entfernt und dem Auge seine natürliche Öffnung zurückgibt.",
+      "forehead-contouring": "Verkleinert eine zu hohe Stirn oder glättet vorstehende Knochen für ein besseres optisches Gleichgewicht des Gesichts.",
+      "genioplasty": "Bringt den Unterkiefer ins Gleichgewicht – mit Implantaten, Knochenverlagerung oder nicht-operativem Filler.",
+      "cheek-enhancement": "Modelliert die Wangen und entfernt überschüssiges Fett oder stellt verlorenes Volumen mit Eigenfett oder Filler wieder her.",
+      "body-contouring": "Entfernt hartnäckiges lokales Fett und betont die Körperkurven mit modernsten Liposuktions- und Modellierverfahren.",
+      "breast-surgery": "Brustvergrößerung, -straffung oder -verkleinerung mit den sichersten und fortschrittlichsten operativen Lösungen.",
+      "gynecomastia": "Eine schnelle, endgültige Lösung für vergrößerte Drüsen und Fett in der männlichen Brust – für einen straffen, männlichen Look.",
+      "tummy-tuck": "Näht getrennte Muskeln wieder zusammen und entfernt überhängende Haut für einen flachen Bauch und eine harmonische Taille.",
+      "arm-lift": "Entfernt erschlaffte Haut und hängendes Fett für straffe Arme, die zur restlichen Figur passen.",
+      "thigh-lift": "Eine Lösung bei erschlafften Innen- und Außenseiten der Oberschenkel sowie den dadurch entstehenden Reibungen und Bewegungsproblemen.",
+      "bbl": "Formt und hebt das Gesäß mit Eigenfett (BBL) oder Silikonimplantaten.",
+      "vaginal-rejuvenation": "Ästhetische und funktionelle Lösungen für Veränderungen im Intimbereich nach Geburten oder mit zunehmendem Alter.",
+      "vaginal-fat-filler": "Stellt das volle, jugendliche Aussehen des Bereichs mit Eigenfett oder medizinischem Filler wieder her.",
+      "vaginoplasty": "Baut die innere Muskelstütze durch operative Straffung wieder auf, bei leichteren Fällen auch per Laser.",
+      "penile-aesthetics": "Ästhetische und operative Lösungen zur Vergrößerung des Penisumfangs unter Aufsicht von Fachärzten für Urologie und Genitalbereich.",
+      "penile-lengthening": "Durchdachte Lösungen zur Vergrößerung der sichtbaren Länge durch Lösen des Aufhängebandes oder Entfernen von Schamfett."
+    },
+    "guideRows": [
+      {
+        "need": "Erschlaffte Haut an Wangen und Kiefer oder tiefe Falten um Mund und Nase",
+        "slug": "facelift"
+      },
+      {
+        "need": "Ihre Augenbrauen hängen über den Lidern, oder Sie haben tiefe Stirn- und Zornesfalten",
+        "slug": "brow-lift"
+      },
+      {
+        "need": "Höcker auf dem Nasenrücken, große Nasenspitze, eine Nase, die nicht zu Ihrem Gesicht passt, oder Atembeschwerden",
+        "slug": "rhinoplasty"
+      },
+      {
+        "need": "Abstehende Ohren – Ihre oder die Ihres Kindes (ab 5–6 Jahren)",
+        "slug": "otoplasty"
+      },
+      {
+        "need": "Schmale oder asymmetrische Lippen oder ein langer Abstand zwischen Nase und Mund",
+        "slug": "lip-aesthetics"
+      },
+      {
+        "need": "Doppelkinn oder erschlaffte Haut und Muskeln am Hals",
+        "slug": "neck-lift"
+      },
+      {
+        "need": "Hängende Lider oder Fettpolster unter den Augen, die weder durch Ruhe noch durch Cremes verschwinden",
+        "slug": "blepharoplasty"
+      },
+      {
+        "need": "Hohe Stirn, zurückweichender Haaransatz oder vorstehende Stirnknochen",
+        "slug": "forehead-contouring"
+      },
+      {
+        "need": "Kleines, zurückweichendes Kinn – oder ein zu langes, vorstehendes Kinn",
+        "slug": "genioplasty"
+      },
+      {
+        "need": "Rundes Gesicht mit vollen Wangen, die Sie modellieren möchten, oder hängende oder eingefallene Wangenknochen",
+        "slug": "cheek-enhancement"
+      },
+      {
+        "need": "Hartnäckiges lokales Fett an Bauch, Taille oder Rücken, das auf Sport nicht anspricht",
+        "slug": "body-contouring"
+      },
+      {
+        "need": "Kleine, hängende, große oder ungleiche Brüste",
+        "slug": "breast-surgery"
+      },
+      {
+        "need": "Vorstehende oder erschlaffte Brust bei Männern, die durch Sport nicht verschwindet",
+        "slug": "gynecomastia"
+      },
+      {
+        "need": "Erschlaffter Bauch nach Schwangerschaft und Geburten oder nach starkem Gewichtsverlust",
+        "slug": "tummy-tuck"
+      },
+      {
+        "need": "Starke Erschlaffung der Arme oder Fett, das auf Training nicht anspricht",
+        "slug": "arm-lift"
+      },
+      {
+        "need": "Starke Erschlaffung der Oberschenkelhaut oder schmerzhaftes Scheuern beim Gehen",
+        "slug": "thigh-lift"
+      },
+      {
+        "need": "Flaches, zurückweichendes oder asymmetrisches Gesäß",
+        "slug": "bbl"
+      },
+      {
+        "need": "Veränderungen im Intimbereich nach Geburten oder mit dem Alter",
+        "slug": "vaginal-rejuvenation"
+      },
+      {
+        "need": "Die äußeren Schamlippen haben an Volumen verloren und wirken eingefallen oder faltig",
+        "slug": "vaginal-fat-filler"
+      },
+      {
+        "need": "Erschlaffung nach mehreren natürlichen Geburten",
+        "slug": "vaginoplasty"
+      },
+      {
+        "need": "Sorge um Größe oder Form des Penis und Wunsch nach mehr Umfang",
+        "slug": "penile-aesthetics"
+      },
+      {
+        "need": "Tatsächlich oder scheinbar zu kurzer Penis",
+        "slug": "penile-lengthening"
+      }
+    ],
+    "faqItems": [
+      {
+        "q": "Werden die Operationen unter Vollnarkose durchgeführt?",
+        "a": "Das hängt vom Eingriff und Ihrem Fall ab. Ein Facelift (2 bis 4 Stunden) und eine Nasenkorrektur (2 bis 3 Stunden) erfolgen unter Vollnarkose. Ohrenkorrekturen bei Erwachsenen und Eingriffe an den Wangen erfolgen unter örtlicher Betäubung, bei kleinen Kindern unter Vollnarkose. Lidoperationen werden örtlich oder in Vollnarkose durchgeführt. Ihr Arzt entscheidet, was für Sie am besten passt."
+      },
+      {
+        "q": "Bleiben sichtbare Narben zurück?",
+        "a": "Wir legen die Schnitte an versteckten Stellen an: um das Ohr und am Haaransatz beim Facelift, in den Nasenöffnungen bei der geschlossenen Nasenkorrektur, hinter dem Ohr bei der Ohrenkorrektur, im Mund bei Kinn und Wangen, in der natürlichen Falte des Oberlids, an der Bikinilinie bei der Bauchdeckenstraffung sowie um die Brustwarze oder in der Brustumschlagfalte."
+      },
+      {
+        "q": "Wie lange dauert die Erholung?",
+        "a": "Das hängt vom Eingriff ab. Zum Beispiel: Nasenschiene 5 bis 7 Tage, Rückkehr zur Arbeit nach einer Ohrenkorrektur nach wenigen Tagen und nach der Behandlung einer Gynäkomastie nach 3 bis 5 Tagen. Nach einer Körperformung ist 4 bis 6 Wochen ein medizinisches Mieder nötig, nach einer Bauchdeckenstraffung zwei Monate kein schweres Heben. Nach einem Facelift sind einen Monat lang anstrengende Aktivitäten und Sonne zu meiden."
+      },
+      {
+        "q": "Wie sehe ich meine neue Nase vor der Operation?",
+        "a": "Vor der Nasenkorrektur erstellen wir Fotos und eine 3D-Simulation, um Ihnen das erwartete Ergebnis zu zeigen und mit Ihnen zu besprechen."
+      },
+      {
+        "q": "Gibt es Alternativen ohne Operation?",
+        "a": "Bei einigen Leistungen ja: kosmetische Fäden, HIFU und Eigenfett für die Gesichtsstraffung; Botox oder Fäden zum Anheben der Augenbraue; Filler für Lippen und Kinn; Straffungsfäden oder Botox für den Hals; und Laser zur vaginalen Straffung in leichten Fällen. Ihr Arzt entscheidet, was zu Ihrem Fall passt."
+      },
+      {
+        "q": "Eignen sich Bauch-, Arm- und Oberschenkelstraffung nach starkem Gewichtsverlust?",
+        "a": "Ja. Diese Operationen sind dafür gedacht, erschlaffte Haut nach Schwangerschaft oder starkem Gewichtsverlust zu behandeln, auch nach einer Schlauchmagen-Operation."
+      },
+      {
+        "q": "Lassen sich mehrere Eingriffe kombinieren?",
+        "a": "In manchen Fällen ja. Ein Halslift wird zum Beispiel oft mit einem Facelift kombiniert, für ein rundum jugendliches Ergebnis. Ihr Arzt entscheidet dies nach der Beurteilung Ihres Falls."
+      },
+      {
+        "q": "Sind Eingriffe im Intimbereich vertraulich?",
+        "a": "Ja. Erwartungen und Ergebnisse werden mit den Fachärzten in völliger Privatsphäre und Vertraulichkeit besprochen, und vor dem Termin dürfen Sie keine aktive Harnwegs- oder Genitalinfektion haben."
+      }
+    ]
   }
 }
