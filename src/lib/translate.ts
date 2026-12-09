@@ -236,11 +236,16 @@ function parseBody(body: string): Line[] {
   })
 }
 
+/** Brand names must not be transliterated by the engines: put the Latin spelling in before translating. */
+function protectBrand(t: string): string {
+  return t.replace(/عيادة\s+أوريك/g, 'Orec Clinic').replace(/أوريك/g, 'Orec').replace(/شتراومان/g, 'Straumann')
+}
+
 async function translateOne(post: { title: string; excerpt: string; body: string }, target: { deepl: string; libre: string }) {
   const lines = parseBody(post.body)
   const texts = [post.title, post.excerpt || '', ...lines.filter((l) => l.translate).map((l) => l.text)]
   const idx = texts.map((t, i) => (t.trim() ? i : -1)).filter((i) => i >= 0)
-  const input = idx.map((i) => texts[i])
+  const input = idx.map((i) => protectBrand(texts[i]))
   let translated: string[]
   if (useDeepl()) {
     try {
@@ -295,7 +300,7 @@ export async function translationDiagnostics() {
     ok: false,
   }
   try {
-    const text = ['مرحبا بكم في عيادة أوريك', 'زراعة الأسنان السويسرية']
+    const text = ['مرحبا بكم في عيادة أوريك', 'زراعة الأسنان السويسرية شتراومان'].map(protectBrand)
     if (useDeepl()) {
       const r = await deepl(text, 'EN-US')
       out.via = 'deepl'
